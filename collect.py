@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """SnapshotRank 排名收集器。
 
-每 3 小時跑一次，把 App Store 各國排行榜存成精簡的文字檔，只保留最近 N 天（預設 30）。
+每 2 小時左右跑一次，把 App Store 各國排行榜存成精簡的文字檔，只保留最近 N 天（預設 30）。
 長期歷史由手機 App 自己保存，伺服器這邊只當作「最近幾天的緩衝」。
 
 資料來源（都是 Apple 公開的）：
@@ -22,6 +22,9 @@
 每個 .txt 一行一個國家：「國碼 第1名ID 第2名ID ...」，名次就是排列順序（舊格式，只留 14 天）。
     days/2026-11-14/apps/00.txt … ff.txt   依 App ID 分包（App 現在讀這個，見 write_shards）
     days/2026-11-14/coverage.txt           每個榜抓到了哪些國家
+    best/2026-11-14/apps/00.txt … ff.txt   最新兩天「到目前為止的當天最佳」，還沒放進 days/（見 update_best）
+
+days/ 裡每天存的是：最新兩天＝當天最後一次收集的名次；更舊的日子＝當天最佳名次。
 
 只用標準函式庫，GitHub Actions 不用另外安裝套件。
 """
@@ -48,6 +51,13 @@ from config import COUNTRIES, IPHONE_GENRES, MAC_GENRES  # noqa: E402
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Safari/605.1.15"
 MANIFEST_VERSION = 1
 SHARDS = 256  # 分包數。App 用「App ID % 256」找檔案，改了舊版 App 會找錯檔，不要動
+
+# 最新幾天存「最後一筆」。今天那份是 App 的「目前名次」，▲▼ 是今天跟昨天比，
+# 這兩天存最佳的話兩個都會不準；更舊的日子換成當天最佳
+LAST_DAYS = 2
+# 換檔之後至少隔多久才改 manifest 的 fetchedAt（叫手機重抓）。GitHub 的檔案快取 5 分鐘，而且不看網址的 ?v=，
+# 太早叫手機來抓會拿到換檔前的舊檔，之後也不會再重抓
+ANNOUNCE_AFTER = 15 * 60
 
 
 class RateGate:
@@ -255,6 +265,17 @@ def legacy_files(day_dir: str) -> list[str]:
     return sorted(f[:-4] for f in os.listdir(day_dir) if f.endswith(".txt") and f != "coverage.txt")
 
 
+def ranked(ids: list[str]) -> list[tuple[str, int]]:
+    """一份榜 → [(App ID, 名次)]。不是數字的項目（補位的 "-"）略過；同一份榜裡重複出現只算最前面那次"""
+    out: list[tuple[str, int]] = []
+    seen: set[str] = set()
+    for i, app in enumerate(ids):
+        if app.isdigit() and app not in seen:
+            seen.add(app)
+            out.append((app, i + 1))
+    return out
+
+
 def write_shards(day_dir: str, results: dict[str, dict[str, list[str]]]) -> None:
     """依 App ID 分包：同一個 App 在所有國家、所有榜的名次寫在同一行，
     依「App ID 除以 SHARDS 的餘數」分成 SHARDS 個小檔。手機只要下載自己追蹤的 App 所在的那一包。
@@ -271,12 +292,8 @@ def write_shards(day_dir: str, results: dict[str, dict[str, list[str]]]) -> None
             if not ids:
                 continue
             ccs.append(cc)
-            seen: set[str] = set()
-            for i, app in enumerate(ids):
-                if not app.isdigit() or app in seen:  # 同一份榜裡重複出現：只算最前面那次
-                    continue
-                seen.add(app)
-                buckets[int(app) % SHARDS].setdefault(app, {}).setdefault(key, []).append(f"{cc}:{i + 1}")
+            for app, rank in ranked(ids):
+                buckets[int(app) % SHARDS].setdefault(app, {}).setdefault(key, []).append(f"{cc}:{rank}")
         if ccs:
             coverage.append(key + " " + " ".join(ccs))
     apps_dir = os.path.join(day_dir, "apps")
@@ -326,7 +343,163 @@ def read_day(day_dir: str) -> dict[str, dict[str, list[str]]]:
     return results
 
 
-def publish(partials: list[dict], out: str, keep_days: int, legacy_days: int = 14) -> int:
+# ---------- 當天最佳 ----------
+# 每次收集把每個 App 在每國每榜的最好名次累積在 best/<日期>/（格式跟 days/ 一樣，但 manifest 不列，App 不會讀）。
+# 一天過了 LAST_DAYS 天之後，用它換掉 days/<日期>/ 的內容，再把 best/<日期>/ 刪掉。
+# 不能用 read_day 還原：最佳名次會有兩個 App 同名次，read_day 是用名次找 App，會蓋掉一個。
+
+Ranks = dict[str, dict[str, dict[str, int]]]  # App → 榜 → 國 → 名次
+
+
+def read_shard(path: str) -> Ranks:
+    out: Ranks = {}
+    if not os.path.exists(path):
+        return out
+    with open(path) as f:
+        for line in f:
+            app, *fields = line.rstrip("\n").split("\t")
+            for field in fields:
+                key, _, entries = field.partition("=")
+                for entry in entries.split(","):
+                    cc, _, r = entry.partition(":")
+                    if cc and r.isdigit():
+                        out.setdefault(app, {}).setdefault(key, {})[cc] = int(r)
+    return out
+
+
+def read_coverage(path: str) -> dict[str, set[str]]:
+    if not os.path.exists(path):
+        return {}
+    with open(path) as f:
+        rows = [line.split() for line in f]
+    return {r[0]: set(r[1:]) for r in rows if r}
+
+
+def merge_min(dst: str, srcs: list[str]) -> int:
+    """把幾個資料夾（apps/ ＋ coverage.txt）合成一份：每個 App 每國每榜取最小的名次，coverage 取聯集。
+    dst 必須是新的資料夾。回傳名次筆數"""
+    os.makedirs(os.path.join(dst, "apps"))
+    total = 0
+    for n in range(SHARDS):
+        name = os.path.join("apps", f"{n:02x}.txt")
+        merged: Ranks = {}
+        for src in srcs:
+            for app, keys in read_shard(os.path.join(src, name)).items():
+                mine = merged.setdefault(app, {})
+                for key, by_cc in keys.items():
+                    slot = mine.setdefault(key, {})
+                    for cc, r in by_cc.items():
+                        if r < slot.get(cc, r + 1):
+                            slot[cc] = r
+        lines = []
+        for app, keys in sorted(merged.items(), key=lambda kv: int(kv[0])):
+            total += sum(len(v) for v in keys.values())
+            lines.append(app + "\t" + "\t".join(
+                f"{k}=" + ",".join(f"{cc}:{r}" for cc, r in sorted(v.items())) for k, v in sorted(keys.items())))
+        with open(os.path.join(dst, name), "w") as f:
+            f.write("\n".join(lines) + ("\n" if lines else ""))
+    coverage: dict[str, set[str]] = {}
+    for src in srcs:
+        for key, ccs in read_coverage(os.path.join(src, "coverage.txt")).items():
+            coverage.setdefault(key, set()).update(ccs)
+    with open(os.path.join(dst, "coverage.txt"), "w") as f:
+        f.write("\n".join(k + " " + " ".join(sorted(v)) for k, v in sorted(coverage.items())) + "\n")
+    return total
+
+
+def count_entries(day_dir: str) -> int:
+    return sum(len(v) for n in range(SHARDS)
+               for keys in read_shard(os.path.join(day_dir, "apps", f"{n:02x}.txt")).values() for v in keys.values())
+
+
+def update_best(out: str, day: str, results: dict[str, dict[str, list[str]]]) -> None:
+    """把這次收集的名次併進 best/<day>/。要在 days/<day>/ 被這次的結果換掉之前呼叫：
+    還沒有 best/<day>/ 時（剛上線、或上次沒寫成功），先拿 days/<day>/ 裡前一次的名次當起點"""
+    root = os.path.join(out, "best")
+    best_dir, tmp, run_dir = (os.path.join(root, x) for x in (day, ".merged", ".run"))
+    for d in (tmp, run_dir):
+        shutil.rmtree(d, ignore_errors=True)
+    os.makedirs(run_dir)
+    write_shards(run_dir, results)
+    earlier = best_dir if os.path.isdir(best_dir) else os.path.join(out, "days", day)
+    total = merge_min(tmp, [d for d in (earlier, run_dir) if os.path.isdir(d)])
+    shutil.rmtree(best_dir, ignore_errors=True)
+    os.rename(tmp, best_dir)
+    shutil.rmtree(run_dir)
+    print(f"[{day}] best of day so far: {total} ranks", flush=True)
+
+
+def finalize_days(out: str, kept: list[str], metas: dict[str, dict], now: dt.datetime) -> None:
+    """最新 LAST_DAYS 天以外、還有 best/<日期>/ 的日子：把 days/<日期>/ 換成當天最佳。
+    分兩步：這次先換檔案（記下 bestAt），下一次收集（至少隔 ANNOUNCE_AFTER 秒）才改 fetchedAt 讓手機重抓"""
+    root = os.path.join(out, "best")
+    stamp = "%Y-%m-%dT%H:%M:%SZ"
+
+    # 第二步：上次換好檔案的日子，現在才通知手機
+    for day in kept[:-LAST_DAYS]:
+        meta = metas.get(day)
+        if not meta or meta.get("best") or "bestAt" not in meta:
+            continue
+        swapped = dt.datetime.strptime(meta["bestAt"], stamp).replace(tzinfo=dt.timezone.utc)
+        if (now - swapped).total_seconds() < ANNOUNCE_AFTER:
+            continue
+        # 手機看到 fetchedAt 變了就會重抓，並用它當這筆名次的時間。記在最後一筆的前 1 分鐘：
+        # 不會排在最後一筆後面被當成比較新的名次，換算成各地時間也還是跟原本同一天
+        last = dt.datetime.strptime(meta["fetchedAt"], stamp)
+        moved = last - dt.timedelta(seconds=60)
+        if moved.strftime("%Y-%m-%d") != day:
+            moved = last + dt.timedelta(seconds=60)
+        meta["fetchedAt"] = moved.strftime(stamp)
+        meta["best"] = True
+        print(f"[{day}] best of day announced ({meta['fetchedAt']})", flush=True)
+
+    # 第一步：換檔案。某一天失敗就留著最後一筆、下次再試，不影響其他天
+    if not os.path.isdir(root):
+        return
+    for day in sorted(os.listdir(root)):
+        best_dir = os.path.join(root, day)
+        if day in kept[-LAST_DAYS:]:
+            continue
+        if day in kept and day in metas:
+            try:
+                before, total = replace_with_best(os.path.join(out, "days", day), best_dir, root)
+                metas[day]["bestAt"] = now.strftime(stamp)
+                print(f"[{day}] replaced with best of day: {before} -> {total} ranks", flush=True)
+            except Exception as e:
+                print(f"::warning::{day} not replaced with best of day: {e!r}", flush=True)
+                if day in kept[-LAST_DAYS - 3:]:
+                    continue  # 再試幾天；一直失敗就放棄，不要讓 best/ 越積越多
+        shutil.rmtree(best_dir)  # 換好了、過期的日子，或是上次沒清掉的暫存資料夾
+
+
+def replace_with_best(day_dir: str, best_dir: str, root: str) -> tuple[int, int]:
+    """把一天的 apps/ 和 coverage.txt 換成當天最佳。檢查過才換，中途失敗會換回來。回傳（原本幾筆, 換完幾筆）"""
+    tmp, old, apps = os.path.join(root, ".final"), os.path.join(root, ".old"), os.path.join(day_dir, "apps")
+    for d in (tmp, old):
+        shutil.rmtree(d, ignore_errors=True)
+    try:
+        before = count_entries(day_dir)
+        total = merge_min(tmp, [day_dir, best_dir])
+        old_cov, new_cov = (read_coverage(os.path.join(d, "coverage.txt")) for d in (day_dir, tmp))
+        # 最佳一定包含原本的每一筆；少了就是哪裡讀錯，寧可留著最後一筆
+        if not before or total < before or any(not ccs <= new_cov.get(k, set()) for k, ccs in old_cov.items()):
+            raise RuntimeError(f"best has {total} ranks, last has {before}")
+        os.rename(apps, old)
+        os.rename(os.path.join(tmp, "apps"), apps)
+        os.replace(os.path.join(tmp, "coverage.txt"), os.path.join(day_dir, "coverage.txt"))
+        return before, total
+    except Exception:
+        if os.path.isdir(old):
+            shutil.rmtree(apps, ignore_errors=True)
+            os.rename(old, apps)
+        raise
+    finally:
+        for d in (tmp, old):
+            shutil.rmtree(d, ignore_errors=True)
+
+
+def publish(partials: list[dict], out: str, keep_days: int, legacy_days: int = 14, now: dt.datetime | None = None) -> int:
+    now = now or dt.datetime.now(dt.timezone.utc)
     results: dict[str, dict[str, list[str]]] = {}
     stats: dict[str, int] = {}
     fetched = max(p["fetchedAt"] for p in partials)
@@ -344,6 +517,12 @@ def publish(partials: list[dict], out: str, keep_days: int, legacy_days: int = 1
     if not total or ok / total < 0.6:
         print("too many failures, not publishing", file=sys.stderr)
         return 1
+
+    # 當天最佳是附加的：出錯只留警告，不能擋住今天的名次
+    try:
+        update_best(out, day, results)
+    except Exception as e:
+        print(f"::warning::best of day not updated: {e!r}", flush=True)
 
     days_root = os.path.join(out, "days")
     day_dir = os.path.join(days_root, day)
@@ -393,6 +572,10 @@ def publish(partials: list[dict], out: str, keep_days: int, legacy_days: int = 1
         except Exception:
             pass
     old_days[day] = {"date": day, "fetchedAt": fetched, "files": sorted(results.keys()), "stats": stats}
+    try:
+        finalize_days(out, kept, old_days, now)
+    except Exception as e:
+        print(f"::warning::best of day not finalized: {e!r}", flush=True)
     days_meta = []
     for d in kept:
         ddir = os.path.join(days_root, d)
