@@ -1,0 +1,930 @@
+290339294	6007-iphone-paid=ae:122,ar:61,au:138,bb:163,bn:40,bo:80,br:70,bw:37,ca:135,cl:53,co:30,cr:22,do:33,ec:52,eg:149,gb:154,gd:63,gh:119,gt:26,hk:160,hn:39,id:34,il:101,in:172,iq:44,jo:138,jp:185,ke:48,kr:131,kw:50,lb:67,lk:56,lr:4,mg:119,mn:96,mo:133,mu:161,mv:117,mx:73,my:78,mz:31,na:18,ng:136,ni:112,nz:96,om:111,pa:28,pe:61,ph:56,pk:110,py:66,qa:108,sa:138,sg:72,sn:27,sv:25,tc:80,th:48,tt:189,tw:110,ug:101,uy:78,ve:17,vn:132,za:51	iphone-paid=lr:47,ve:194
+298348766	6020-iphone-paid=at:95,be:193,ch:96,de:102,dk:127,ee:135,fr:71,gr:199,jp:183,kh:198,kr:182,lb:189,lu:183,no:150,se:180	6020-mac-paid=de:196,gr:68
+298596830	6011-iphone-free=bj:193,fr:147,se:160
+301246942	6003-iphone-paid=am:128,cn:159,hk:93,id:151,jp:147,kh:44,kr:18,my:134,qa:171,sg:106,vn:46
+305014494	6000-iphone-paid=ae:30,am:8,ao:18,ar:50,at:124,au:145,az:27,be:23,bf:41,bg:159,bh:56,br:66,bw:38,ca:130,cg:27,ch:103,cn:80,co:148,cy:75,cz:77,de:134,dk:131,eg:41,es:93,fr:60,gb:120,ge:59,gr:52,hk:21,hr:143,hu:178,id:78,ie:175,il:5,in:21,it:48,jm:135,jo:68,jp:146,ke:78,kh:10,kr:128,kw:69,kz:79,lb:16,lk:96,lt:184,lu:70,lv:121,mk:87,ml:24,mm:14,mo:34,mt:95,mx:92,mz:20,na:55,nl:146,no:167,pa:58,pe:134,ph:147,pk:66,pl:155,pt:78,ro:93,rs:75,ru:53,sa:86,se:128,sg:67,sk:100,sl:2,sn:25,th:32,tn:28,tr:35,tw:49,tz:36,ua:55,us:142,uy:98,uz:25,vn:30,za:25,zw:37	6000-mac-paid=il:175	iphone-paid=sl:30
+324901598	6007-iphone-free=dk:92
+327375070	6002-iphone-paid=bf:180
+329231582	6010-iphone-paid=ar:144,at:186,au:56,be:135,bg:118,br:90,ca:92,ch:152,cl:55,co:137,cr:85,cy:112,de:138,dk:62,do:66,ec:151,es:77,fi:92,fr:125,gb:83,gr:31,gt:168,hk:151,hn:83,hr:80,hu:137,id:92,ie:69,il:63,it:66,jp:145,kr:69,lt:143,lu:159,lv:168,mx:58,my:71,nl:106,no:47,nz:72,pa:40,ph:155,pl:136,pt:108,qa:164,sa:86,se:77,sg:62,si:193,sk:151,sv:78,th:64,tr:75,tt:99,us:197,uy:156,ve:74,za:103
+336577502	6014-iphone-paid=jp:173
+354936286	6010-iphone-free=at:122,ba:52,be:15,bg:85,ch:118,de:83,gr:118,lu:45,mt:74,nl:1,pl:59,ro:78,se:131,ua:125	iphone-free=nl:32	iphone-grossing=nl:8
+363393502	6020-iphone-free=bn:174
+366297822	6012-iphone-paid=ao:5,ar:56,br:1,ci:39,cl:105,co:90,cr:95,do:98,ec:91,es:96,fr:187,gt:97,hn:58,hr:119,ie:151,it:88,mo:106,mx:9,mz:9,ni:29,pa:65,pe:103,pl:142,pt:12,py:25,sv:103,uy:64,ve:99	6012-mac-paid=br:47,pl:178	iphone-paid=ao:141,br:5,mx:194,mz:162
+370880990	6002-iphone-free=nz:7	iphone-free=nz:93
+370901726	6002-iphone-free=gb:51
+371081694	6016-iphone-free=hu:96
+380800734	6010-iphone-free=cn:148
+384045534	6009-iphone-free=kr:105
+386656478	6024-iphone-free=bb:130,bm:149,bs:104,bz:133,cv:142,dm:148,do:152,ec:141,gd:161,gt:139,gy:53,hn:79,jm:174,kn:110,ky:113,lc:127,lr:157,ni:137,pg:194,sl:190,sv:171,tc:150,tt:184,vc:165
+388393694	6002-iphone-free=at:165
+396121310	6009-mac-free=it:113
+398456030	6015-iphone-free=kr:49	6015-mac-free=kr:111
+418108894	6006-iphone-paid=dk:31,fi:13,no:19,se:14
+423979998	6012-iphone-free=al:134,de:24,lu:131	6012-mac-free=al:153
+426562526	6000-iphone-free=ae:41,af:179,ao:102,ar:163,at:153,au:46,az:49,bb:9,bg:117,bm:122,bn:42,ca:188,ch:88,ci:179,cl:49,co:80,cr:86,cy:107,cz:163,de:95,dm:173,do:89,ec:76,eg:109,es:52,gb:156,gd:120,gh:144,gr:89,gt:200,hk:65,hn:80,hu:92,ie:196,il:73,in:135,it:166,kh:50,kn:183,ky:135,la:89,lc:141,lk:111,lu:112,me:139,mg:22,mo:144,mu:195,mv:124,mw:108,mx:59,my:110,na:33,ne:78,ni:139,nl:93,no:174,np:134,nz:42,om:62,pe:147,pg:106,ph:67,pt:65,qa:51,ro:145,rw:165,sa:130,sc:172,se:165,sg:49,sr:162,st:170,sv:112,th:68,tr:158,vc:185,vn:151,za:78
+429383646	6015-mac-free=lk:169
+432180190	6020-iphone-paid=be:131,bm:61,br:167,cv:10,dk:56,fi:167,il:184,mt:61,nl:159,no:191,pl:162,se:127,sg:125,uy:184	6020-mac-paid=dk:62,gb:142
+432942558	6010-iphone-free=be:136,nl:13
+438426078	6016-iphone-free=cn:86	6016-mac-free=kn:111
+445573854	6024-iphone-free=cn:52,mm:167,mo:78
+446634206	6008-mac-paid=az:173,co:189,ro:171,sn:45,tz:144,ve:68,za:200
+448639966	6008-iphone-free=ae:146,ai:197,al:176,ar:156,at:30,au:44,az:197,ba:151,bb:141,be:33,bg:80,bh:174,bm:66,bn:91,bo:95,bs:141,ca:48,ch:61,cl:69,co:125,cr:126,cz:115,de:31,dk:41,dm:170,do:163,ec:61,ee:135,es:98,fi:52,fm:106,fr:171,ga:133,gb:51,gd:175,gr:150,gt:111,gy:141,hk:85,hn:127,hr:96,hu:105,ie:43,il:151,in:157,is:198,it:74,jm:120,jp:38,ke:166,kn:106,kw:191,ky:162,lc:175,lk:128,lu:56,mk:193,mo:122,ms:89,mt:93,mu:190,mw:92,mx:59,my:200,na:69,ni:111,nl:28,no:84,nz:51,om:193,pa:185,pe:96,ph:74,pt:173,qa:184,ro:129,rs:127,se:34,sg:82,si:139,sk:125,st:150,sv:81,tc:175,to:149,tt:180,tw:99,ug:179,us:71,uy:89,vc:143,ve:92,vg:72,vu:136,xk:125,za:108	iphone-grossing=lu:62
+452707806	6009-iphone-free=bh:57,es:165,fi:127,gb:123,kz:117
+459030238	6009-iphone-free=kh:18,vc:193
+468507870	6017-mac-free=ie:69
+471303390	6008-iphone-free=ne:154
+479935966	6012-iphone-paid=am:145,by:115,gh:150,il:172,jm:113,kw:142,lb:83,ni:113,om:123,pk:123,tt:153,uz:117
+481370590	6003-iphone-free=ag:106,ai:173,bb:13,bm:129,bs:17,bz:122,ca:181,co:79,cr:39,cv:189,dm:68,do:7,ec:30,fj:128,gd:42,gt:57,gy:3,hn:20,jm:9,kh:175,kn:56,ky:34,lc:3,ms:48,mw:92,ni:128,rw:122,sz:193,tc:20,tt:17,us:32,vc:51,vg:2	iphone-free=do:178,gy:72,lc:115,vg:83
+488626142	6006-iphone-free=om:140
+492473054	6016-iphone-paid=al:175,be:179,by:173,ch:183,co:178,dk:109,fr:150,gt:135,hn:156,jo:174,lu:131,nl:164,no:186,ru:126,sv:162,ve:94
+493941470	6017-iphone-free=ms:114
+495504606	6006-iphone-free=cr:105,ec:167,gt:149,ni:92,zw:134
+496096478	6010-iphone-paid=am:100,ar:73,at:37,au:98,az:149,be:46,bh:119,bo:55,br:59,by:109,ca:86,ch:44,ci:28,cl:57,cn:69,co:50,cr:27,cy:182,cz:153,de:65,dk:18,do:46,dz:51,ec:45,ee:95,es:39,fi:24,fr:110,gb:158,ge:95,gr:93,gt:66,hn:22,hr:155,hu:189,id:179,ie:117,il:176,in:111,is:72,it:21,jp:72,ke:50,kr:58,kw:188,kz:142,lk:65,lt:58,lu:28,lv:35,ma:78,md:54,mn:21,mo:76,mx:51,my:192,mz:42,ng:146,ni:12,nl:35,no:30,nz:126,pa:46,pe:68,ph:151,pk:182,pl:170,pt:132,ro:180,ru:54,se:40,sg:34,si:122,sk:165,sl:18,sv:75,th:104,tt:49,tw:46,ua:114,us:163,uy:79,ve:20,vn:74,ye:36,za:114,zm:25
+498732510	6010-iphone-paid=ae:1,al:1,ar:24,at:1,au:6,ba:1,be:1,bg:2,br:6,by:2,ca:8,ch:1,cl:43,co:3,cy:2,cz:1,de:1,dk:1,dz:3,ec:27,ee:1,eg:1,es:1,fi:2,fr:1,gb:1,gr:2,hk:2,hr:1,hu:1,ie:1,il:7,is:5,it:1,jp:76,kw:10,lt:1,lu:1,lv:1,ma:1,md:1,me:1,mk:1,mt:1,mx:40,my:4,na:4,nl:1,no:1,nz:9,om:18,pl:1,pt:1,qa:6,ro:1,rs:1,sa:4,se:1,sg:2,si:1,sk:1,th:27,tn:27,tr:1,tw:26,ua:1,us:5,xk:1,za:28	iphone-grossing=de:64	iphone-paid=ae:4,al:3,at:1,au:105,ba:2,be:1,bg:6,br:156,by:25,ch:1,co:100,cy:36,cz:7,de:1,dk:6,dz:114,ee:14,eg:30,es:3,fi:21,fr:1,gb:23,gr:12,hk:109,hr:1,hu:5,ie:32,is:194,it:2,lt:3,lu:3,lv:18,ma:31,md:1,me:6,mk:1,mt:1,my:194,na:90,nl:2,no:34,nz:136,pl:1,pt:5,qa:118,ro:1,rs:1,sa:32,se:4,sg:51,si:1,sk:2,tr:12,ua:2,xk:1
+501483486	6011-iphone-paid=au:120,bs:195
+510238430	6011-iphone-paid=bb:137,hk:194,ky:110
+510659038	6020-iphone-free=lb:14	6020-mac-free=lb:110
+511711198	6015-iphone-free=kr:164
+516779230	6020-mac-free=id:105
+517250782	6017-iphone-paid=ao:122,ar:163,at:99,be:167,bm:126,bo:111,br:182,bt:24,cg:84,ch:176,co:174,dk:162,ec:73,fi:134,fj:131,fr:153,gr:107,gt:129,hn:45,hr:140,hu:157,jm:54,jo:155,kh:42,lb:92,lu:139,mg:116,mk:95,ml:131,mx:154,mz:57,ng:77,ni:74,om:153,pk:90,pt:110,si:196,sn:91,sv:130,tt:168,uy:119,vc:63,ve:85,ye:18,zw:12	iphone-paid=zw:160
+517332958	6010-iphone-free=cl:125,is:178
+518802910	6015-iphone-free=cy:2,gr:127	iphone-free=cy:101
+522583774	6026-mac-paid=am:77,ar:75,at:124,au:117,be:102,bg:187,br:154,ca:87,ch:110,cz:158,de:115,dk:198,ee:74,eg:35,es:158,fr:123,gb:105,gt:87,hk:115,id:173,is:92,it:88,jp:158,kw:109,lt:65,lu:165,mx:194,nl:122,no:89,om:43,pl:129,se:133,sk:131,sv:63,tr:178,us:97
+522826206	6015-iphone-paid=az:109,ch:147,kz:170,tr:23
+527575774	6020-iphone-paid=be:57,fr:77
+537631710	6001-iphone-free=iq:55,lc:64,sr:41,sz:151	6001-mac-free=nl:49
+551998942	6012-iphone-free=dk:53,no:66	6012-mac-free=dk:62
+560846814	6007-mac-paid=ao:117,ar:200,at:195,bg:174,bn:42,bo:189,br:107,bs:78,ca:166,cl:191,cn:165,co:187,cr:166,cy:130,cz:150,de:104,do:197,fi:190,gb:94,hk:131,hr:106,id:130,ie:164,is:198,it:122,jo:88,kg:167,kw:161,la:73,lu:175,mo:167,my:154,ng:136,om:80,pa:160,pe:195,pk:183,pl:120,pt:150,ro:150,ru:197,sg:174,sk:113,sv:77,th:186,tw:90,uy:195,vn:150,ye:22,zw:76	mac-paid=ye:169
+571455198	6017-iphone-paid=au:77,bf:76,ca:102,fi:153,lc:95,tw:19	iphone-paid=tw:196
+573907422	6012-iphone-paid=fi:82,se:26
+574282718	6006-iphone-paid=bg:112,fi:172,gm:26,hu:147,is:48,lt:108,se:77,sk:190
+574923230	6002-mac-paid=ao:98,at:183,bo:128,fr:100,gy:44,hn:179,jo:154,jp:87,tn:22	mac-paid=gy:150,tn:74
+575154654	6014-iphone-paid=ae:5,ag:13,ai:35,al:13,am:75,ao:10,ar:4,at:2,au:53,az:24,ba:11,bb:28,be:6,bf:16,bg:9,bh:3,bj:37,bm:86,bn:11,bo:11,br:3,bs:31,bt:148,bw:72,by:13,bz:13,ca:34,cd:51,cg:48,ch:17,ci:45,cl:3,cm:96,co:9,cr:2,cv:15,cy:7,cz:2,de:2,dk:27,do:48,dz:5,ec:8,ee:11,eg:12,es:2,fi:2,fj:100,fr:6,ga:97,gb:17,gd:192,ge:104,gh:60,gm:144,gr:4,gt:8,gy:51,hn:78,hr:3,hu:2,id:13,ie:6,il:3,iq:37,is:43,it:6,jm:46,jo:2,ke:50,kg:56,kh:144,kn:67,kr:22,kw:13,ky:58,kz:43,lb:8,lc:81,lk:92,lr:58,lt:5,lu:8,lv:9,ly:136,ma:17,md:33,me:28,mg:45,mk:24,ml:46,mm:14,mn:55,mr:100,mt:6,mu:3,mv:19,mw:38,mx:6,my:3,mz:12,na:13,ne:24,ng:138,ni:21,nl:3,no:33,nr:60,nz:26,om:3,pa:3,pe:4,pg:101,ph:13,pk:14,pl:3,pt:6,pw:26,py:3,qa:43,ro:2,rs:10,ru:69,rw:15,sa:36,sb:61,sc:17,se:14,sg:58,si:10,sk:2,sl:34,sn:29,sr:53,sv:5,sz:128,tc:49,td:40,th:92,tj:56,tm:27,tn:179,tr:18,tt:33,tw:78,tz:37,ua:16,ug:4,us:22,uy:2,uz:62,vc:39,ve:10,vg:128,vn:108,xk:31,ye:44,zm:68,zw:46
+580775134	6018-iphone-free=cl:198,do:178,gd:143,ge:118,jp:50,kr:168,la:49,mo:75,om:198,ph:176,sg:141,tw:100
+582697694	6008-iphone-paid=ar:157,at:148,bb:91,be:147,bn:142,br:168,by:183,ch:186,cl:144,co:187,cr:197,cy:137,dk:30,do:140,ee:148,es:175,fi:120,fr:187,ge:118,gr:36,gt:138,hn:197,hr:142,id:191,ie:156,is:104,it:188,jm:147,ky:72,kz:192,lb:157,lr:73,lt:147,lu:128,lv:151,ml:159,mo:185,ng:157,nl:182,no:126,nz:156,pe:44,ph:111,pl:175,pt:132,ru:163,se:114,sg:183,sv:158,tr:138,tt:166,tw:182,ve:91,za:156
+589013214	6020-iphone-free=ca:10,hk:67	6020-mac-free=ca:34,hk:118,ml:83
+593277662	6002-iphone-free=pt:26
+597933022	6018-iphone-free=dz:139,fm:83,lb:123,ms:79,td:19
+605021406	6011-iphone-free=be:39	6011-mac-free=be:85
+624598750	6011-iphone-paid=mz:86,tm:23
+626805470	6024-iphone-free=ae:12,af:188,ag:162,am:107,az:133,bt:131,cd:185,cg:192,co:151,cv:187,cy:102,dm:200,dz:118,eg:16,fj:161,fm:91,ga:147,gd:42,ge:7,gh:42,gm:63,gw:144,ke:2,ky:184,lb:48,lc:199,lk:53,lr:125,lv:135,mg:138,ms:66,mu:56,mv:118,mw:91,mz:111,na:169,ne:16,ng:147,np:60,nr:127,pg:162,ph:93,pk:20,pw:23,py:129,qa:17,rw:17,sa:105,sb:166,sc:33,sl:142,st:74,sz:43,td:92,tj:123,tm:153,tn:57,to:199,tz:21,ug:9,vg:163,vu:21,za:164,zm:31,zw:41	iphone-free=ae:86,eg:178,ge:72,ke:45,qa:125
+627895774	6010-iphone-paid=jp:86
+647265758	6016-iphone-paid=ba:73,bm:102,kr:182,mu:181,th:174,vg:25
+655514846	6015-iphone-free=ch:99,sz:193
+720825822	6003-mac-free=la:86,mn:175
+724786142	6017-iphone-paid=al:94,ar:93,br:95,bw:103,by:72,bz:105,cl:86,co:194,cr:112,cy:123,do:86,ec:153,es:47,fr:84,gr:179,hn:71,hr:175,hu:170,it:67,kr:79,ky:87,lb:136,lt:148,lu:175,lv:137,mn:171,mx:187,ni:51,pa:175,pe:108,pt:85,ru:38,sk:150,sv:156,tc:81,tm:33,tr:118,tt:154,ua:140,uy:48,uz:145,vn:137
+733722078	6002-iphone-free=kr:44
+786200542	6015-mac-free=fr:119
+793145310	6009-iphone-free=by:196,is:144,pl:13
+794631390	6017-iphone-free=il:30	6017-mac-free=il:127
+794884574	6006-iphone-paid=au:62	6006-mac-paid=au:180
+807389150	6023-iphone-free=cn:30,hk:187
+827366110	6002-mac-paid=bn:137,cz:186,dk:183,gr:192,hn:98,id:138,kg:95,ky:87,lv:183,mn:159,mu:145,mv:75,ng:120,om:200,pt:168,sc:80,sk:182,za:181
+836381918	6011-iphone-free=jp:99	6011-mac-free=jp:140
+846599902	6007-mac-free=ag:146,ai:121,al:174,ao:160,bb:76,bh:123,bm:81,bn:59,bs:137,bt:123,bz:89,cr:147,cy:181,dm:102,do:138,ec:193,ee:120,fi:186,fj:114,gd:73,gh:186,gr:36,gt:191,gy:112,hn:157,hr:153,is:74,jm:105,jo:135,ke:158,kn:64,kw:175,lb:104,lc:108,lk:167,lt:162,lv:157,mk:167,mn:199,mo:144,mt:98,mu:129,na:171,om:176,pa:138,pe:187,pg:157,qa:155,sc:159,si:142,sr:150,sv:192,sz:162,tn:188,tt:90,tz:170,ug:158,uy:145,vc:115,ve:151,zw:155	mac-free=gr:118
+849796318	6014-iphone-paid=ae:158,bn:179,pg:66,sb:46,tn:172
+853661406	6013-mac-free=dk:78
+869223134	6005-mac-free=ae:42,af:13,ag:16,ai:13,al:15,am:18,ao:24,ar:24,at:24,au:7,az:18,ba:17,bb:18,be:28,bf:29,bg:18,bh:12,bj:17,bm:10,bn:7,bo:10,br:29,bs:13,bt:14,bw:11,by:8,bz:14,ca:9,cd:24,cg:18,ch:45,ci:23,cl:18,cm:27,cn:17,co:24,cr:13,cv:65,cy:17,cz:33,de:23,dk:10,dm:10,do:15,dz:19,ec:16,ee:13,eg:30,es:17,fi:28,fj:9,fm:9,fr:9,ga:21,gb:35,gd:13,ge:13,gh:23,gm:8,gr:30,gt:14,gw:15,gy:17,hk:15,hn:14,hr:21,hu:15,id:27,ie:24,il:40,in:31,iq:35,is:12,it:19,jm:18,jo:16,jp:7,ke:20,kg:21,kh:15,kn:15,kr:1,kw:17,ky:13,kz:20,la:10,lb:15,lc:13,lk:17,lr:17,lt:16,lu:17,lv:18,ly:18,ma:17,md:19,me:14,mg:12,mk:16,ml:18,mm:13,mn:9,mo:12,mr:35,mt:17,mu:18,mv:19,mw:26,mx:32,my:12,mz:22,na:25,ne:19,ng:31,ni:8,nl:27,no:8,np:13,nz:7,om:18,pa:13,pe:14,pg:14,ph:8,pk:28,pl:23,pt:24,pw:62,py:3,qa:15,ro:24,rs:16,ru:14,rw:16,sa:41,sb:13,sc:51,se:12,sg:7,si:15,sk:23,sl:22,sn:20,sr:47,st:16,sv:10,sz:12,tc:14,td:20,th:10,tj:16,tm:12,tn:14,tr:21,tt:14,tw:23,tz:18,ua:51,ug:20,us:10,uy:16,uz:26,vc:9,ve:10,vg:9,vn:8,vu:35,xk:23,ye:12,za:34,zm:22,zw:19	mac-free=au:198,bn:142,fj:156,jp:79,kr:1,mm:191,mn:195,nz:168,ph:156,py:46,sg:178,vn:144
+877789406	6012-iphone-paid=dk:6,se:174	iphone-paid=dk:89
+878365662	6008-iphone-paid=ao:66,bj:84,cd:49,cg:7,ga:36,mg:117,ml:147,mn:128,mv:195,mz:69,sc:8,tz:112,ug:185,ye:65	iphone-paid=cg:45,sc:29
+878896606	6015-mac-free=kn:54
+885379038	6020-iphone-free=cn:141	6020-mac-free=cn:64
+907002334	6005-iphone-free=au:171,bn:163,cn:26,hk:36,mo:45,ms:112,my:97,nz:162,sg:70,tw:80	6005-mac-free=au:131,ca:155,cn:20,gb:170,hk:50,ie:117,jp:123,kh:131,kr:134,me:133,mm:146,mn:123,mo:18,my:62,nz:73,pw:61,se:144,sg:60,th:158,tm:115,tr:26,tw:60,vn:147
+908954334	6015-mac-paid=ae:117,at:52,bg:51,br:130,ca:102,ch:73,de:32,es:41,fr:101,hr:33,it:66,lt:36,lu:60,nl:55,no:108,pl:69,pt:94,qa:36,ro:72,tr:121,us:64
+910886110	6009-iphone-free=fr:125
+912561374	6005-iphone-free=ag:189,bb:158,bh:185,bm:95,bz:104,fm:139,gd:138,kn:78,ky:96,la:123,lc:124,lr:165,ml:70,ms:138,tc:125,to:196,us:115,vc:124,vg:137	6005-mac-free=ao:186,au:180,bb:77,bs:110,ca:139,ee:140,hr:137,ie:192,ke:194,mg:148,mz:150,na:174,nz:153,ph:36,tz:157,us:182
+917903838	6013-iphone-paid=ae:92,ag:36,am:159,ar:157,az:121,bg:107,bh:67,bm:35,bn:75,by:93,cl:142,co:119,cr:160,de:85,dk:134,do:140,ec:79,ee:178,eg:76,fr:169,gb:86,gh:64,gr:130,gt:175,hr:72,hu:158,id:75,ie:149,il:92,in:86,iq:56,ke:41,kh:45,kw:72,kz:188,la:19,lb:28,lc:39,lk:118,lt:129,lv:92,mk:147,mn:103,mo:109,mu:154,mx:161,my:54,mz:24,ng:45,ni:137,no:189,om:45,pa:138,pe:130,ph:136,pl:150,pt:144,py:54,qa:144,ro:165,ru:162,sa:78,se:113,sg:134,si:84,sk:76,sn:73,sv:75,th:37,tj:32,tr:39,tt:177,tw:188,tz:120,ua:132,uy:110,uz:34,ve:100,vn:102,za:156
+918481374	6017-iphone-paid=gh:194
+921337310	6017-iphone-paid=ag:86,ai:22,bb:48,bn:55,bs:118,bw:95,bz:94,gh:84,gm:37,hn:59,in:171,jm:44,kh:70,kn:63,ky:29,mt:80,mv:167,mz:47,om:190,pg:41,ph:140,sc:99,sg:152,sl:45,tt:55,tz:51,ug:72,vg:49,vn:33,za:146,zw:182	iphone-paid=ai:191
+923916510	6003-iphone-free=jp:78
+925438942	6015-iphone-paid=ar:68,at:110,au:159,be:183,bh:100,bo:59,br:39,ca:188,ch:143,cl:25,cn:115,co:50,cr:80,dk:131,ec:34,es:87,fr:70,gh:111,gr:131,gt:117,hn:61,hr:99,hu:191,is:38,it:191,jp:115,ke:146,kr:164,mx:48,nl:172,no:98,pa:146,pe:52,ph:193,pk:114,pl:149,pt:123,py:86,ro:159,sg:147,sv:97,sz:14,th:171,tw:157,us:157,uy:98,ve:47,za:85,zw:35
+927969758	6020-iphone-free=me:21	6020-mac-free=lk:122
+928347102	6007-iphone-free=kr:41
+929638366	6002-iphone-free=fr:118	6002-mac-free=fr:176
+931723742	6020-iphone-free=lk:56	6020-mac-free=do:152,eg:159,gy:74,iq:116,kw:187,tn:89
+933145054	6003-mac-free=tw:17
+939421918	6016-iphone-free=cr:154	6016-mac-free=cr:197
+941655518	6009-iphone-free=be:16	6009-mac-free=be:6,sn:112
+943016926	6014-iphone-free=pg:149
+943847902	6020-iphone-free=py:104
+950359262	6004-iphone-free=rs:176
+955157214	6012-iphone-free=pg:182	6012-mac-free=sl:149
+955334110	6008-mac-paid=by:115,ge:91,lu:164,ua:184
+968458206	6002-iphone-free=al:6,gr:176,xk:176	iphone-free=al:54
+971847390	6011-iphone-paid=sn:84
+973055710	6011-iphone-paid=jp:189,no:21	iphone-paid=no:145
+973421278	6002-mac-free=cl:184
+975939550	6020-iphone-free=bf:1,bj:9,ci:28,ml:74	6020-mac-free=bf:13
+978840798	6017-mac-paid=gb:158,gr:153,id:145,ie:168,ph:162,pl:192,qa:87,ro:49,sc:1,sk:175,zw:14	mac-paid=sc:74
+994112478	6020-iphone-free=mo:41,zm:179	6020-mac-free=zm:129
+996402398	6018-iphone-paid=ae:186,al:31,cd:14,dz:16,kz:155,lv:101,ng:113,no:192,pe:141,ro:133,sa:157,vn:113
+998904798	6009-iphone-free=at:115,cm:143,de:42,to:157	6009-mac-free=at:119,by:161,de:96,iq:89,md:92,pl:188,sk:145,tz:83
+1016647134	6018-iphone-free=am:98,by:110,il:148,kg:167,kz:106,md:194,tj:101,tm:171
+1019317214	6023-iphone-free=bo:68
+1036045790	6011-iphone-paid=al:62
+1037188062	6006-mac-free=jp:53
+1041586910	6013-iphone-paid=ae:172,am:51,bb:40,be:189,bh:97,bm:57,br:141,bs:13,ca:103,cl:190,cn:148,co:189,cz:183,de:92,dm:13,do:65,dz:26,ec:156,ee:174,eg:179,es:140,fi:156,fr:187,gb:140,gt:170,hk:117,id:190,ie:123,il:135,is:69,jm:23,kh:143,ky:38,lc:18,lk:192,lt:167,lu:107,ml:37,mo:108,mr:21,mu:83,my:162,ng:52,nz:144,om:144,pk:106,pl:180,py:53,ro:185,sa:104,sg:179,tc:22,th:140,tt:14,uy:73,vc:16,vg:11,vn:191,xk:47	iphone-paid=vg:190
+1044413150	6004-iphone-free=bn:150,bs:102,bz:120,fm:67,gd:178,lc:14,ms:113,pw:155,tc:126,vg:132	6004-mac-free=bs:57,gh:122,hn:175,mn:55,ph:185
+1044809694	6001-iphone-free=ag:155,ar:148,bb:159,bm:148,bo:146,bs:114,by:193,bz:140,dm:110,do:127,ee:143,fm:161,gh:191,gt:163,gy:189,hn:137,hr:182,il:120,in:120,jm:139,kn:161,lc:151,ms:197,mx:53,my:107,ng:139,ni:171,pe:104,py:132,sc:194,sv:120,sz:120,tt:152,uy:187,vc:124,ye:184,zm:79,zw:200	6001-mac-free=bg:109,by:120,co:189,ee:130,ge:121,gt:81,hr:157,ie:124,in:150,lb:62,mk:39,mx:197,ng:91,rs:120,ru:194,tr:175
+1052455390	6016-iphone-free=cn:46,hk:117,mo:122	6016-mac-free=cn:162
+1052681694	6023-iphone-free=ae:178,af:180,ag:35,ai:40,al:41,am:16,ao:100,az:32,bf:182,bg:104,bj:166,bm:194,bs:13,bw:45,by:26,bz:16,ci:129,cm:124,cv:164,cy:87,dm:12,ee:172,fi:60,fm:186,gd:139,ge:23,gh:155,gr:126,gw:5,hn:60,jo:175,kg:24,kh:160,ky:181,kz:36,la:198,lt:83,lv:57,md:53,me:25,mg:45,ml:186,mm:98,mn:47,mt:138,mv:109,ne:29,nr:11,pl:183,pt:169,rs:30,ru:12,rw:18,sb:6,sc:12,sg:145,si:109,st:2,tc:192,td:195,tj:18,tm:74,to:183,tr:66,ug:150,uz:38,vc:162,ve:134,vg:35,vn:185,vu:72,ye:81	iphone-free=ru:95,st:150
+1054967774	6017-mac-free=mu:77,ni:41,vc:162
+1055789534	6007-iphone-free=us:102
+1059481310	6007-mac-free=kz:161
+1063270878	6013-iphone-paid=at:96,ch:109,de:165,lu:114	6013-mac-paid=de:166
+1064801246	6002-iphone-free=na:9	iphone-free=na:101
+1065306078	6008-mac-paid=ae:127,ar:159,at:135,be:106,bg:37,bh:154,bn:40,br:95,ch:158,cl:102,cn:89,co:132,cy:95,cz:75,de:187,dk:86,do:149,ec:147,ee:48,eg:157,es:125,fi:68,fr:97,gh:124,gr:74,gt:155,hk:68,hr:58,hu:76,id:167,il:69,in:96,is:92,it:152,jo:66,jp:183,kh:23,kr:57,kw:104,kz:126,la:36,lt:79,lu:148,lv:81,ma:47,md:47,mo:70,mu:73,mx:147,my:127,ni:92,nl:101,no:117,nz:196,om:55,pa:184,pe:185,ph:143,pk:129,pl:72,pt:86,py:163,qa:91,ro:70,rs:43,rw:1,sa:90,se:75,sg:113,si:63,sk:105,sv:147,th:89,tr:65,tt:138,tw:59,tz:102,ua:144,vn:83,za:152	mac-paid=bn:195,kh:153,rw:6
+1071518430	6015-iphone-free=tw:169
+1073411806	6015-iphone-free=sa:86,st:97,ye:135
+1075736286	6000-iphone-free=mo:171
+1076811742	6000-iphone-free=jp:129
+1082955742	6020-iphone-free=ai:153,pa:84,ve:97
+1083451870	6014-iphone-free=bm:81
+1087664350	6018-iphone-free=la:6,th:7	iphone-grossing=la:96
+1092958430	6006-iphone-paid=ar:69,at:154,bs:77,by:178,cl:160,cn:193,es:179,kh:96,mo:137,mx:196,pe:111,pk:100,tw:108,tz:139,us:197,uy:95
+1096177630	6023-iphone-free=bh:155,sa:57
+1099475166	6015-iphone-free=bn:199,md:5	iphone-free=md:72
+1099490782	6006-iphone-paid=al:30,az:115,bg:160,eg:117,gh:59,gr:146,kh:54,lb:193,mw:30,my:190,tn:40,tt:152
+1101239262	6009-iphone-free=ie:15	6009-mac-free=ee:131,ie:7,mt:82
+1107017950	6011-iphone-free=ae:144,ag:105,al:158,ar:98,at:64,au:30,bb:140,be:97,bg:80,bh:155,bm:156,bn:24,bo:114,bs:69,bt:141,bz:54,ca:33,ch:86,cl:75,co:173,cr:99,cy:110,cz:61,de:83,dk:54,do:133,ee:35,es:80,fi:54,fr:90,gb:32,ge:190,gr:94,hk:183,hn:194,hr:77,hu:91,id:175,ie:32,il:114,in:165,is:31,it:60,jm:143,jp:196,ky:178,kz:164,la:151,lt:44,lu:184,lv:59,md:62,mm:126,mn:174,mt:69,mu:101,mv:68,mx:73,ni:130,nl:85,no:36,nz:50,pa:89,pe:98,ph:84,pk:198,pl:66,pt:49,pw:159,py:85,ro:75,rs:122,sc:47,se:49,sg:116,si:49,sk:69,th:153,tj:180,tn:115,to:193,tr:168,tt:112,ua:172,us:27,uy:121,ve:109,vu:183,xk:172,za:117	6011-mac-free=bn:191,de:192,dm:184,do:9,gb:196,hn:199,ie:40,in:142,iq:42,it:124,me:168,mv:137,mx:80,mz:187,np:115,pl:62,sr:165,us:125,vc:187	mac-free=do:120
+1107540702	6003-mac-free=sn:180,tj:111
+1109965022	6008-mac-paid=bs:18,ee:86,gt:120,hk:122,hu:179,ie:188,kr:148,lk:161,mm:15,my:181,pk:127,sg:188,si:157	mac-paid=bs:103,mm:157
+1113602526	6000-iphone-free=bo:141,mv:40,py:122,uy:85
+1119488990	6000-iphone-free=cn:65
+1134371550	6015-iphone-free=kr:13	6015-mac-free=kr:87	iphone-free=kr:191
+1138219998	6018-iphone-free=ae:143,am:72,ar:55,at:31,au:37,ba:71,bb:194,be:64,bg:29,bh:41,bj:69,br:171,by:47,bz:186,ca:31,ch:37,cl:167,co:98,cr:197,cy:61,cz:14,de:43,dk:36,dz:170,ec:190,ee:21,eg:186,es:63,fi:39,fr:118,gb:54,ge:12,gr:85,hn:105,hr:126,hu:36,ie:50,il:36,in:119,is:81,it:61,jm:160,jp:128,kh:176,kr:185,kw:193,kz:56,lk:42,lt:72,lv:29,ma:165,md:38,me:84,mk:75,mt:29,mv:184,mx:133,my:185,mz:115,nl:69,no:30,nz:37,om:188,pe:187,ph:42,pl:22,pt:49,ro:67,rs:66,ru:51,se:34,sg:140,si:45,sk:23,sv:54,tn:122,tt:94,tw:144,ua:74,us:57,uy:128,uz:89,vn:143,xk:165,za:86
+1139702238	6002-iphone-free=fi:23
+1140550878	6012-mac-free=me:180
+1152147166	6016-iphone-paid=ae:154,al:72,am:40,ar:104,at:94,az:75,bb:52,be:120,bg:75,bh:107,bo:33,br:139,by:60,ch:162,cl:127,cn:149,co:73,cr:109,cy:61,cz:66,de:170,dk:104,do:84,ec:60,ee:58,eg:181,es:105,fi:68,fr:173,gr:82,gt:63,hk:97,hn:60,hr:69,hu:74,id:73,ie:118,il:88,in:51,it:126,jm:67,jo:68,jp:180,kh:79,kr:114,kz:87,lb:107,lk:78,lt:87,lu:88,lv:100,md:62,mk:95,mn:72,mo:124,mt:113,mu:85,mx:62,my:97,mz:32,ni:156,nl:123,no:115,om:190,pa:145,pe:53,pg:13,ph:70,pk:27,pl:84,pt:73,py:80,qa:191,ro:93,sa:183,sc:20,se:110,sg:181,si:51,sk:55,sv:56,th:52,tt:40,tw:115,ua:81,uy:85,vc:23,vg:9,vn:78,za:74	6016-mac-paid=ae:139,au:137,cz:111,sa:119	iphone-paid=vg:176
+1155517918	6027-iphone-paid=ae:68,ar:28,at:87,au:128,be:103,br:92,ca:118,ch:102,cr:37,de:102,dk:103,ec:57,es:78,fi:105,fr:119,gb:116,hk:163,il:92,it:105,jp:126,mx:53,nl:88,no:177,pl:181,ru:98,sa:70,se:101,sg:142,th:74,us:166,uy:51,za:92
+1158545118	6023-iphone-free=us:172
+1161250782	6017-iphone-free=md:170
+1168448222	6023-iphone-paid=ae:100,at:75,ch:116,cr:72,cz:1,de:148,dk:122,es:171,gb:139,hu:85,ie:90,it:135,om:32,pl:128,sa:93,sk:1,tr:184	iphone-paid=sk:136
+1170382814	6020-iphone-free=lr:102,ly:108,mw:197,pg:133,sb:150,zm:175	6020-mac-free=gh:174
+1175722206	6016-iphone-free=hk:138,mo:55,tw:108	6016-mac-free=mo:127,tw:59
+1176568286	6003-mac-free=bh:198
+1189930462	6016-mac-free=sv:171
+1192352222	6012-iphone-paid=au:159,be:193,bg:176,bh:164,co:108,dk:133,ee:102,fi:141,gh:123,hk:137,ie:178,in:135,ke:160,kh:129,kw:190,lv:179,mo:95,mu:108,mw:15,mx:160,na:85,nl:197,no:159,nz:155,pa:106,pt:141,ro:138,se:137,sg:125,th:109,tt:117,tw:141,vn:95,za:113
+1192743390	6020-iphone-free=jo:53
+1194552286	6002-iphone-free=nl:52
+1195621598	6014-iphone-free=ai:131,am:153,bb:126,by:47,co:196,cz:180,dm:12,do:183,ge:185,gh:162,gr:180,hn:107,kg:182,kz:113,lu:177,ms:115,mt:124,ni:128,nr:142,py:139,ru:139,sc:91,si:176,sk:147,tj:177,tm:82,ua:127,uz:178	iphone-grossing=ae:93,am:59,ar:90,at:45,au:82,az:38,ba:75,be:48,bf:82,bg:34,bm:51,bn:79,bo:63,by:22,ca:58,ch:58,cl:72,cr:58,cy:32,cz:35,de:49,dk:50,dm:55,do:79,dz:87,ee:39,eg:77,es:50,fi:65,fr:72,gb:93,ge:57,gr:24,gt:97,hk:59,hn:86,hr:43,hu:35,id:60,ie:82,is:81,it:40,jo:56,jp:83,kg:41,kh:91,kr:65,ky:77,kz:20,lb:52,lc:81,lt:38,lu:37,lv:33,md:60,me:48,mk:65,mn:70,mo:40,ms:50,mt:70,mx:76,my:62,na:91,ne:18,ni:66,nl:66,no:54,nz:78,pa:91,pe:80,pg:71,pk:97,pl:54,pt:73,py:62,qa:90,ro:46,rs:30,ru:4,sa:79,se:54,sg:66,si:41,sk:26,sv:79,td:85,th:79,tj:19,tm:26,to:13,tt:29,ua:27,ug:93,us:70,uy:85,uz:35,xk:96,zw:39
+1195922910	6000-iphone-free=no:86	6000-mac-free=no:115
+1203245278	6014-mac-paid=ae:66,al:94,ar:184,at:181,bf:3,bg:125,bh:96,bj:20,bm:15,bo:181,br:153,bs:81,by:100,cg:27,ci:61,cr:133,cz:192,dz:39,ec:174,eg:142,fj:25,gh:131,hk:177,hn:113,hr:147,hu:159,id:187,il:182,in:111,iq:57,is:141,jp:140,kg:100,kr:99,kz:127,lv:131,mg:45,mo:174,mt:197,my:117,na:137,ng:121,om:117,pe:147,ph:141,pk:126,pl:166,qa:183,ru:74,sa:60,se:200,th:136,tj:93,tr:187,tt:172,tw:130,ua:149,ug:65,uz:120,vn:63,xk:19,za:173
+1204231646	6014-iphone-paid=td:112
+1207137502	6020-iphone-free=tw:44
+1208400350	6012-iphone-paid=ma:62,my:124,ug:65
+1210014942	6010-iphone-free=ci:90,cn:40
+1212720094	6014-iphone-paid=nr:52
+1212723678	6012-iphone-free=kn:16	iphone-free=kn:164
+1212811230	6005-iphone-free=zm:193
+1213284062	6012-iphone-free=bn:182,my:32,sg:96
+1215095006	6009-iphone-free=af:162,is:193,lk:49,mm:146,mn:199,nr:119,to:104	6009-mac-free=cz:154,ec:61,ie:189,lb:130,pe:161,ph:194,pt:181,qa:139
+1216135390	6002-iphone-free=dm:35,do:186,fm:192,jm:196,ms:91,mv:86,no:108,tc:71,tr:105,vu:12	iphone-free=vu:110	iphone-grossing=bj:82,ms:39
+1221862622	6000-mac-free=ag:41,am:169,ao:152,ar:152,at:186,az:137,bb:107,bg:149,bh:110,bj:115,bm:72,bn:136,bo:98,bz:49,ci:179,cl:163,cm:125,co:178,cr:142,cy:177,dk:142,dm:81,do:135,dz:148,ec:152,ee:128,fi:112,fj:64,ga:159,gd:59,gh:118,gm:73,gr:178,gt:136,gy:46,hn:195,hr:174,hu:190,ie:123,il:160,is:110,jm:75,jo:164,ke:161,kh:186,kn:78,kw:154,ky:125,la:192,lb:131,lk:117,lt:173,lu:135,lv:192,ma:149,md:154,mg:97,mk:177,ml:164,mn:192,mr:103,mt:137,mu:158,mw:184,mz:162,na:195,ng:150,ni:157,no:149,np:144,nz:116,om:162,pa:169,pe:144,pk:178,pt:179,pw:82,py:113,qa:156,ro:188,se:174,sg:196,si:155,sk:180,sl:118,sr:80,sv:156,tn:156,tt:84,tz:183,ug:165,uy:143,vc:31,ve:180,za:173,zw:115
+1222402270	6009-iphone-free=ec:178
+1228589790	6011-mac-paid=ci:19,qa:103,tt:74
+1228896734	6024-iphone-free=ar:34,bo:87,cr:7,ec:15,pe:21,uy:7	iphone-free=cr:144,uy:64
+1230765278	6007-mac-paid=al:65
+1231737310	6014-mac-free=am:17,bg:103,bj:133,bs:6,bw:154,by:66,ci:163,cm:83,ga:155,id:193,ke:25,kg:70,lc:111,ma:200,mm:116,mv:117,my:40,ng:60,no:122,rs:166,sa:129,sg:149,sz:174,tm:157,tn:155,tt:198,ua:146,ye:168,zm:185
+1231870942	6017-iphone-free=tm:39	6017-mac-free=la:28,tm:88
+1234490078	6007-iphone-paid=bg:186,bn:165,cn:90,hk:173,kh:140,kr:54,mk:191,mo:176,ph:187,th:167,tw:130
+1240747230	6003-iphone-free=mk:113
+1246154462	6024-iphone-free=bo:185,by:146,kg:128,mv:123,ru:110,tj:80
+1254660830	6015-iphone-paid=am:68,az:60,dk:124,ee:105,eg:180,id:187,il:109,lu:167,no:158,pl:180,qa:171,ro:147,sa:184,se:167,sk:176
+1262838750	6014-iphone-free=lr:156
+1268263134	6016-iphone-free=no:125
+1269556446	6000-iphone-free=lk:143
+1270890718	6011-iphone-paid=ae:123,ao:41,ar:53,au:38,bh:154,bn:126,bo:11,br:53,bs:79,bz:43,cd:53,cl:49,co:54,cr:23,cv:36,cy:143,cz:184,do:10,ec:21,ee:83,eg:139,es:74,fj:8,ga:13,gh:80,gt:13,hn:13,hr:193,id:153,ie:191,il:108,in:148,jm:116,jo:112,kr:19,ky:79,kz:200,lk:53,lt:190,lv:80,md:89,mg:37,mk:195,mw:19,mx:45,my:106,mz:34,ng:91,ni:11,no:11,nz:101,om:83,pa:27,pe:40,pg:25,ph:47,pk:165,pl:179,pt:72,py:15,qa:93,ro:112,se:33,sg:66,sk:50,sv:8,tw:189,ua:100,ug:15,us:136,uy:56,uz:51,za:44,zw:74	6011-mac-paid=ae:61,ar:21,at:184,au:82,be:178,bg:199,bh:50,bn:22,bo:4,br:11,by:119,ca:76,cd:5,ch:149,ci:6,cl:18,cn:126,co:22,cr:8,cz:115,de:20,dk:148,do:7,ec:10,ee:27,eg:117,es:76,fi:123,fj:12,fr:9,gb:124,gd:7,ge:76,gh:25,gt:5,hk:82,hn:6,hr:64,hu:183,id:94,ie:90,il:89,in:39,it:184,jm:22,ke:73,kr:36,kw:73,kz:38,lk:38,lt:46,lv:48,ma:22,md:86,mk:37,mt:116,mx:19,my:40,mz:16,ng:68,ni:5,nl:99,no:54,nz:70,om:76,pa:15,pe:11,ph:16,pl:101,pt:46,py:9,ro:78,ru:118,se:88,sg:29,sk:32,sv:4,th:172,tt:40,tw:156,tz:3,ua:47,ug:23,us:16,uy:29,vn:162,za:20	iphone-paid=bo:155,do:188,fj:132,ga:180,gt:112,hn:131,kr:193,no:94,sv:130	mac-paid=ar:177,bo:35,br:122,cd:31,ci:95,cl:177,cr:101,de:191,do:39,ec:117,fj:146,fr:60,gd:25,gt:35,hn:63,mz:194,ni:86,pa:141,pe:147,py:120,sv:72,tz:31,us:108
+1273827294	6023-iphone-free=cn:189,mo:107,my:191,sg:80
+1281873118	6002-iphone-free=cn:81
+1282995934	6020-iphone-free=af:143,ao:105,bf:15,bj:146,cd:12,cg:114,ci:85,cm:14,cy:156,ga:111,gm:188,gw:77,lr:50,mg:188,ml:65,mm:174,mr:130,mw:138,mz:158,ne:64,pk:178,pw:75,rw:132,sb:116,sl:61,sn:129,sz:70,td:90,tn:104,tz:123,ug:160	6020-mac-free=au:32,cd:88,cr:63,do:195,ke:169,kh:161,ly:74,mu:109,ne:28,pe:142,sn:64,ug:103
+1287411678	6014-mac-free=ag:112,bs:113,gy:190,lc:91,lr:85,pw:74,sl:157,sr:84,tc:63,tt:162,vc:63
+1290633438	6020-iphone-free=gh:46,gm:118,lr:55,sl:146	6020-mac-free=ae:183,au:110,gd:28,gh:69,gm:38,il:187,jm:63,ke:125,lb:52,lr:59,ng:46,om:104,ph:166,pk:163,sl:84,tz:198
+1290859230	6017-iphone-free=sl:50
+1294020062	6017-mac-free=ag:14,ai:19,al:54,am:105,ao:73,ar:51,at:113,az:190,ba:73,bb:63,be:168,bf:38,bg:47,bh:130,bj:43,bn:80,bo:30,br:190,bs:117,bt:69,bw:39,by:116,bz:45,cd:104,cg:68,ch:156,ci:64,cl:61,cm:163,co:107,cr:47,cv:22,cy:53,cz:137,dk:51,do:41,dz:66,ec:38,ee:39,eg:164,fi:41,fm:54,ga:117,ge:119,gh:112,gr:45,gt:41,gw:113,gy:129,hk:164,hn:47,hr:42,hu:96,ie:111,il:118,iq:14,is:28,jm:63,jo:134,ke:124,kh:113,kn:36,kw:153,lb:27,lc:56,lk:120,lt:84,lu:33,lv:52,ma:86,md:65,me:42,mg:40,mk:30,ml:38,mn:77,mo:46,mr:52,mt:60,mu:40,mv:154,mw:133,mx:132,my:138,mz:88,na:88,ne:52,ni:43,nl:148,no:63,np:113,nz:140,om:105,pa:46,pe:64,pg:75,ph:162,pk:173,pl:181,pt:101,pw:59,py:35,qa:92,ro:92,rs:88,sb:94,sc:193,se:110,sg:135,si:36,sk:61,sl:133,sn:43,sv:28,sz:27,tc:132,td:77,tj:103,tm:150,tn:45,tt:84,tz:88,ug:91,uy:21,vc:145,ve:47,vg:155,xk:56,ye:107,za:128,zw:164
+1295007710	6020-iphone-free=tw:122
+1315972574	6005-iphone-free=cz:65
+1320890078	6011-mac-paid=kh:51,tt:70
+1323264990	6013-iphone-free=mr:98	6013-mac-free=la:92,me:135
+1327817950	6014-iphone-free=kh:141
+1332489182	6013-mac-free=dm:29,hn:111,id:60,is:139,ke:122,la:91,lk:159,md:110,mg:135,mk:85,mv:95,ng:181,np:117,ph:153,tj:164,uy:183
+1333246430	6015-iphone-free=is:56	6015-mac-free=is:17
+1335106014	6010-iphone-free=ma:131,ms:52
+1335560926	6002-iphone-free=sg:132
+1338099934	6012-iphone-free=ba:140,hr:110,me:80,rs:24	6012-mac-free=me:66,rs:103
+1351972062	6000-iphone-free=bg:106,tc:97,tr:4	6000-mac-free=tr:50	iphone-free=tr:134
+1352683230	6002-iphone-paid=cg:102,gy:119
+1355552990	6015-iphone-free=jp:68
+1355591390	6023-iphone-free=kr:57
+1360667102	6026-mac-free=bb:114,bf:114,bj:198,bo:148,cd:132,cg:133,ci:159,cm:145,fj:127,jm:184,ky:95,lb:167,mg:142,na:119,ne:79,om:183,pg:62,py:189,qa:185,sa:199,sl:57,sz:118,to:30,tt:151,ug:132,us:199,ye:172,za:197
+1364404446	6004-iphone-free=gh:104
+1367143902	6005-iphone-free=cn:182
+1367428318	6003-iphone-free=it:136,mt:190
+1370459102	6009-iphone-free=ee:37,pk:5	6009-mac-free=pk:36
+1370791134	6000-mac-free=ae:183,ag:106,al:55,am:68,ar:133,at:96,au:55,az:41,ba:40,be:84,bf:177,bg:78,bh:143,bm:111,bw:156,by:65,ca:112,ch:148,cl:174,cr:179,cy:48,cz:39,dk:16,dz:178,ec:196,ee:1,eg:157,es:59,fi:11,fj:104,fr:112,ga:157,gb:100,ge:33,gh:197,gr:101,hk:183,hn:157,hr:28,hu:88,id:135,ie:81,il:65,is:32,it:121,jo:101,ke:157,kg:110,kn:139,kw:187,ky:89,kz:158,lb:69,lk:107,lr:165,lt:43,lu:52,lv:5,ly:145,ma:158,md:42,me:32,mg:196,mk:44,mo:195,mt:33,mu:125,mv:148,ng:145,nl:77,no:79,np:184,nz:142,om:160,pa:162,pe:36,pk:145,pl:79,pt:50,py:174,qa:125,ro:101,rs:43,ru:164,se:93,sg:160,si:56,sk:64,sv:172,tc:79,tj:141,tn:60,tt:124,ua:119,uy:122,uz:175,ve:171,vg:83,vu:65,xk:42	mac-free=ee:3,lv:136
+1389282014	6007-iphone-paid=ao:132,kg:146,mv:73,sn:150
+1389769950	6024-iphone-free=tw:150
+1390339038	6004-mac-free=bs:47
+1393840606	6017-iphone-free=bh:86
+1401506782	6011-iphone-free=cn:72,mz:194
+1404159454	6020-iphone-free=tw:41
+1406916062	6024-iphone-free=mx:196
+1411235806	6013-iphone-free=ai:123,ru:146	6013-mac-free=lb:174,ru:196
+1412437470	6010-iphone-free=lb:161
+1413829854	6000-mac-free=eg:35
+1419436766	6018-iphone-free=gm:185
+1425669342	6018-iphone-free=af:22,ai:23,pk:84
+1430856926	6009-mac-free=ae:134,am:99,ar:93,at:59,au:66,be:47,bf:23,bg:63,bh:45,bj:16,bo:49,br:68,by:32,ca:93,cg:30,ch:47,cr:120,cz:55,de:97,dk:58,do:50,ee:41,eg:79,es:64,fi:52,fr:64,gb:109,ge:63,gh:75,gr:28,hk:134,hr:166,hu:56,ie:81,il:40,in:177,is:77,it:99,jp:67,kg:94,kr:65,lb:55,lk:100,lt:55,lu:24,lv:6,ma:166,mk:29,mu:70,mx:80,my:126,ne:21,ng:124,nl:73,no:20,np:173,nz:103,ph:85,pk:129,pl:76,pt:94,ro:60,ru:42,sa:65,se:39,sg:24,si:19,sk:70,sn:44,td:34,th:177,tm:28,tn:34,tr:128,tw:151,ua:44,vn:123
+1432424158	6009-mac-free=pl:158
+1435279326	6000-mac-free=ba:197,bj:151,cv:94,gm:160,sg:49
+1435773406	6009-iphone-free=bw:139,na:125,sz:138,za:76	6009-mac-free=gb:17,ie:183,mw:21,za:41
+1437126878	6015-iphone-free=vu:175
+1437159134	6002-mac-free=am:148
+1438072798	6009-iphone-free=gw:181	6009-mac-free=do:96
+1439159518	6003-mac-free=lb:163
+1441553118	6016-iphone-free=lv:185,me:195
+1442478814	6014-mac-free=kn:103
+1444595166	6005-iphone-free=cn:7	6005-mac-free=cn:6	iphone-free=cn:122	mac-free=cn:178
+1444818142	6010-iphone-paid=ae:54,al:41,am:49,ar:86,at:107,au:138,az:50,ba:15,be:117,bg:59,bh:20,bn:5,bo:32,br:54,by:34,ca:7,ch:145,ci:15,cl:66,cn:65,co:51,cr:96,cy:128,cz:52,de:143,dk:105,do:49,ec:79,ee:56,eg:36,es:73,fi:84,fr:109,gb:146,ge:25,gh:23,gr:83,gt:47,hk:52,hr:56,hu:66,id:30,ie:106,il:53,in:52,iq:17,is:51,it:87,jo:67,jp:105,kg:14,kh:17,kr:73,kw:40,kz:33,la:9,lb:74,lk:83,lt:41,lu:109,lv:42,ma:19,md:45,me:34,mk:19,ml:31,mn:18,mt:59,mu:55,mv:10,mx:102,my:33,na:59,ng:80,ni:32,nl:100,no:77,nz:79,om:3,pa:112,pe:54,ph:42,pk:61,pl:52,pt:71,qa:58,ro:61,rs:17,ru:61,sa:82,se:98,sg:73,si:68,sk:38,sv:69,th:59,tj:21,tr:102,tw:68,ua:41,ug:34,us:18,uy:34,uz:18,vn:26,xk:28,ye:29,za:91	iphone-paid=mv:186,om:7
+1444948958	6020-iphone-free=cl:7
+1446260958	6000-iphone-free=ph:135
+1448552414	6012-mac-free=bf:25,bs:164
+1450763230	6011-iphone-free=ag:122,am:122,bt:150,bz:46,cy:129,do:158,fi:129,gb:192,gm:101,hk:116,ie:144,jm:164,kg:89,kh:54,kz:129,la:5,mg:165,mk:74,ml:124,mm:120,my:186,na:174,nz:195,pl:164,rs:153,th:53,tj:37,tw:86,uz:51,vn:149,vu:43	6011-mac-free=dk:83,kg:176,la:105	iphone-free=la:73
+1452058078	6006-iphone-free=am:174,ru:163,td:103,uz:129	6006-mac-free=uz:194
+1452694750	6007-iphone-free=bs:122,pt:161,sk:155,tt:197
+1453480414	6000-iphone-paid=bn:54,hk:123,mo:74,tw:29	6000-mac-paid=tw:179
+1454249438	6001-iphone-free=ae:53,ag:176,ai:153,al:43,am:16,ao:100,ar:58,at:81,au:72,az:30,ba:114,bb:54,be:57,bf:16,bg:49,bh:118,bj:37,bm:143,bn:22,bo:36,br:27,bs:91,bw:69,by:49,bz:77,ca:44,cd:49,cg:9,ch:52,ci:26,cl:21,cm:42,co:29,cr:59,cv:69,cy:35,cz:98,de:39,dk:71,dm:76,do:25,dz:108,ec:89,ee:31,eg:200,es:32,fi:65,fj:161,fm:140,fr:47,ga:31,gb:37,gd:77,ge:112,gh:65,gm:86,gr:95,gt:57,gw:38,gy:57,hn:29,hr:47,hu:72,id:131,ie:143,il:141,iq:150,is:61,it:41,jm:80,jo:125,jp:72,ke:15,kg:14,kh:72,kn:158,ky:120,kz:65,lb:53,lc:42,lk:17,lr:128,lt:56,lu:157,lv:126,ly:116,ma:141,md:121,me:102,mg:17,mk:197,ml:3,mm:154,mn:69,mo:197,mr:192,ms:122,mt:165,mu:118,mv:118,mw:182,mx:15,my:123,mz:158,na:120,ne:7,ng:62,ni:81,nl:37,no:42,np:88,nr:118,nz:73,om:52,pa:11,pe:34,pg:162,ph:25,pk:120,pl:23,pt:34,py:53,qa:143,ro:160,rs:139,ru:41,sa:173,sc:149,se:48,sg:196,si:104,sk:144,sl:148,sn:15,sr:52,st:92,sv:33,td:169,th:139,tj:170,tm:159,tn:161,to:133,tr:105,tt:17,tz:48,ua:16,ug:93,us:41,uy:91,uz:140,vc:75,ve:9,vg:110,vn:146,vu:136,xk:43,ye:10,za:41,zm:75,zw:120	6001-mac-free=ae:123,al:54,ar:136,at:177,au:159,be:154,bg:96,bh:44,br:96,by:31,ca:168,ch:124,cl:72,co:88,cr:83,de:159,ec:98,ee:114,es:117,fi:100,fr:157,gb:159,ge:106,in:144,it:103,jp:118,kz:62,lu:133,mn:45,mx:74,my:185,nl:116,no:106,np:76,nz:159,pe:70,ph:89,pl:167,pt:99,ru:72,sa:97,se:134,sg:117,si:120,sk:136,th:144,tr:113,ua:87,ug:37,xk:20
+1455951838	6013-iphone-free=ne:70
+1458062814	6015-iphone-free=jp:158	6015-mac-free=jp:161
+1458224606	6011-iphone-free=tr:157
+1459241950	6023-iphone-free=cm:178
+1459831774	6014-iphone-paid=at:108,au:161,be:90,cd:187,de:134,es:48,fr:40,it:29,nl:131,sl:149
+1459873758	6017-iphone-free=fj:125
+1460223710	6020-mac-free=fr:147
+1464909790	6002-mac-free=gw:200,kn:170
+1464934622	6013-iphone-free=mv:194	6013-mac-free=ie:140,jo:101,mt:126,qa:115,zm:124
+1465702622	6012-iphone-free=gr:55,it:113,pt:151
+1465785054	6024-iphone-free=bo:129
+1466744542	6002-iphone-free=fi:165,se:117
+1467607774	6002-mac-free=cn:155
+1471091166	6024-iphone-free=jm:133
+1471679198	6018-iphone-free=cv:180,pt:10
+1472550110	6010-iphone-free=ag:178,ba:181,bj:112,bn:162,bs:177,is:197,jm:137,kn:147,ky:194,me:180,mm:173,na:197,sr:169,tt:164,xk:185,zm:93,zw:179
+1473929438	6020-iphone-free=cn:163
+1474387166	6010-iphone-free=py:112
+1475438302	6011-iphone-paid=mx:56,sa:193
+1475708638	6009-mac-free=jp:169
+1477544926	6011-iphone-free=ae:82,af:120,ag:136,ai:34,al:66,am:39,ao:13,ar:64,at:166,az:31,ba:23,bb:68,be:146,bf:108,bg:98,bh:184,bm:181,bn:23,bo:26,bs:18,bt:22,bw:7,by:24,bz:35,cd:83,cg:60,ch:157,ci:135,cl:59,cm:109,co:33,cr:56,cv:47,de:154,dm:53,do:42,dz:59,ec:25,ee:94,eg:77,es:115,fj:100,fm:66,fr:171,ga:113,ge:50,gm:109,gr:141,gt:57,gw:35,gy:55,hn:31,hr:89,id:32,iq:127,it:82,jm:141,ke:50,kg:13,kh:65,kn:54,kw:96,ky:196,kz:20,la:57,lb:70,lc:169,lr:144,lu:149,lv:168,ma:61,md:29,me:144,mg:28,mk:87,mm:65,mn:74,mo:122,mr:164,ms:113,mu:98,mv:106,mx:50,my:66,mz:39,na:21,ne:197,ni:13,nl:173,no:179,np:30,nr:96,nz:112,pa:34,pe:24,pg:86,ph:28,pk:111,pt:92,pw:114,py:41,qa:58,rs:132,ru:14,rw:136,sa:165,sb:6,sg:168,si:118,sk:102,sl:76,sn:84,sr:40,st:100,sv:71,sz:34,tc:47,td:175,tj:6,tm:21,tn:37,to:25,tr:134,tt:53,tw:160,tz:71,ua:35,ug:79,uy:42,uz:25,vc:145,ve:15,vg:126,vn:165,vu:21,xk:39,za:29,zm:39,zw:37	6011-mac-free=az:199,by:155,co:61,de:134,kg:130,kr:163,kz:147,mm:192,mv:130,mx:170,np:172,sz:79,tj:6,to:75,us:168	iphone-free=ao:103,bw:134,ni:187,sb:73,tj:177,to:164	mac-free=tj:177
+1477824478	6007-iphone-free=de:109
+1477991646	6014-iphone-paid=am:196,ar:157,at:105,ba:107,bg:161,bt:96,ca:193,co:114,de:160,es:121,fr:170,ga:167,ge:180,gr:173,il:78,kh:184,kz:166,ma:185,md:156,mg:125,mm:79,mn:154,mr:145,mv:58,nl:190,nz:192,ph:169,ro:175,rw:87,sa:149,se:153,tj:71,vn:104,ye:124
+1480375006	6000-iphone-free=tr:177
+1481178846	6004-iphone-free=jp:52
+1483407582	6009-iphone-free=af:125,mx:189,pw:174,sg:175,zm:139	6009-mac-free=ae:152,ca:197,co:132,de:58,do:88,ie:118,ke:133,kz:190,lu:167,mm:56,mx:193,ng:193,np:92,ph:117,pt:136,sa:182,sn:95
+1483528158	6003-iphone-free=br:49,sr:183
+1485188318	6009-iphone-free=kh:14
+1485346270	6014-iphone-paid=cv:156
+1487295710	6003-mac-free=bh:170,uy:186
+1488014558	6017-iphone-free=pe:16	6017-mac-free=pe:55
+1488123870	6011-iphone-free=am:74,az:134,by:13,ge:110,kg:24,kz:54,md:35,ru:7,tj:13,tm:62,ua:54,uz:22
+1488786142	6003-iphone-free=bo:174,cv:163,fj:101,gw:148,lr:166,ni:172,pw:168,sl:53,tt:135	6003-mac-free=ae:117,al:109,am:67,ao:80,ar:190,az:54,bh:169,bo:86,br:196,by:89,cg:66,ci:115,co:156,cy:93,do:55,dz:94,ee:149,eg:85,fi:158,ge:136,gh:36,iq:140,is:162,jo:83,kh:101,kw:123,kz:105,lb:77,lk:68,lr:24,ma:91,md:182,me:73,mo:55,ng:70,pa:69,pk:101,qa:72,ru:144,rw:70,sa:183,sl:15,td:35,th:192,tr:90,tt:78,tz:150,ua:146,uy:185,uz:75,zw:102
+1488927454	6015-iphone-free=ch:103
+1490106078	6012-mac-free=cl:161
+1490790878	6008-iphone-paid=ai:28,bs:175,bw:148,cd:81,ml:112	iphone-paid=ai:132
+1491976414	6020-iphone-free=br:65	6020-mac-free=br:164
+1492049630	6000-iphone-paid=kw:161,si:135,ua:123
+1492218078	6010-iphone-free=us:150
+1492318174	6008-mac-free=dk:90,jo:16,kg:173,lu:28,sg:103,sn:27,to:111,vc:142,ve:22	mac-free=jo:184,ve:179
+1492434142	6000-mac-free=au:198
+1495654110	6011-iphone-free=ma:32	6011-mac-free=ma:192
+1495717598	6017-iphone-free=uy:133
+1497546462	6015-iphone-free=cl:145,pa:40,pe:185,ve:14	iphone-free=ve:136
+1497879006	6002-iphone-free=mk:32
+1497925086	6016-iphone-free=md:161
+1499452126	6015-iphone-free=id:107
+1501390046	6013-mac-free=by:200,sc:26
+1504299486	6008-iphone-paid=bs:173,bz:83,ge:175,gh:152,mv:142,zw:118	6008-mac-paid=by:156,ge:68,gh:98,lv:145
+1505083102	6023-iphone-free=ug:115
+1505906910	6000-iphone-free=nz:116
+1505946846	6007-iphone-free=cn:177
+1506229470	6014-iphone-free=us:185
+1506729694	6014-mac-paid=il:8
+1508191454	6014-mac-paid=al:75,am:31,ar:107,at:2,au:18,az:134,ba:59,be:22,bg:73,bh:87,bm:75,bn:32,bo:48,by:23,ca:121,ch:17,ci:23,cl:141,co:4,cr:74,cy:27,cz:85,de:33,dk:97,do:58,ec:112,ee:13,eg:48,es:21,fi:48,fr:12,gb:51,gd:21,ge:17,gh:64,gr:76,gt:93,hk:90,hn:175,hr:35,hu:123,id:156,ie:39,il:2,in:22,is:38,it:4,jm:109,jo:187,ke:59,kg:3,kw:4,kz:63,lk:102,lt:20,lu:39,lv:31,md:76,me:10,mk:42,mn:74,mo:62,mt:66,mu:55,my:82,mz:59,na:114,ng:93,nl:116,no:125,nz:126,om:28,pe:95,ph:56,pk:42,pl:110,pt:71,py:41,qa:53,ro:86,rs:1,ru:75,sc:37,se:100,sg:59,si:75,sk:8,sv:177,th:108,tj:30,tr:113,tw:132,ua:79,ug:49,us:39,uy:144,uz:31,vn:76,za:90
+1508555742	6023-iphone-free=cr:143
+1510131934	6003-mac-free=in:42
+1510315742	6000-iphone-free=my:86
+1510372318	6006-iphone-paid=de:31
+1510590686	6020-iphone-free=sa:84
+1511199454	6020-mac-free=ae:120,af:19,al:21,am:36,ar:42,at:165,au:186,az:13,ba:36,be:143,bg:26,bh:65,bo:20,br:71,bs:37,by:82,ca:103,ch:98,ci:35,cl:37,co:49,cr:35,cy:66,cz:92,de:84,dk:166,do:17,dz:36,ec:21,ee:151,eg:39,es:82,fi:125,fr:70,gb:150,gd:24,ge:60,gh:90,gr:37,gt:21,hk:199,hn:17,hr:54,hu:151,id:100,il:72,in:129,iq:61,it:74,jm:58,jo:53,ke:58,kg:29,kh:22,kw:152,kz:73,lb:27,lt:70,lv:41,ly:61,ma:26,md:22,mg:17,mk:43,mm:89,mn:37,mt:97,mu:50,mx:45,my:127,na:85,ni:19,np:121,om:99,pa:43,pe:23,pg:34,ph:67,pk:82,pl:141,pt:72,py:17,qa:105,ro:37,rs:33,ru:38,sa:110,si:180,sk:84,sn:46,sv:13,td:63,th:122,tj:29,tn:47,tr:60,tt:34,tw:181,tz:174,ua:37,ug:25,uy:21,uz:38,ve:21,vg:10,vn:146,xk:22,ye:48,za:110,zm:99,zw:111
+1512229854	6013-mac-free=nz:188
+1512667358	6006-iphone-paid=ge:66,mo:194,mt:174
+1516417246	6024-iphone-free=jo:63
+1517172446	6002-iphone-free=tc:119
+1517218014	6001-iphone-free=au:146,sg:171	6001-mac-free=lk:56
+1519611102	6009-mac-free=am:88,ar:156,au:119,br:93,cl:84,dz:84,eg:145,gb:147,ge:119,gh:118,in:182,jp:178,ke:77,kr:169,kz:117,ly:24,ma:157,no:155,nz:141,pa:59,rs:119,ru:44,sa:140,sl:33,sv:55,tr:138,tw:183,ua:56,uz:58,vn:98,za:169,zw:56
+1520506334	6016-iphone-paid=ae:18,al:68,am:89,ao:69,bg:55,bh:56,bn:107,bo:125,by:23,cd:35,ci:44,cm:8,cr:198,cy:152,cz:50,do:194,ec:149,ee:152,eg:73,fi:183,ge:48,gh:28,gr:137,gt:114,hk:71,hu:94,id:81,il:133,in:75,iq:33,ke:78,kg:56,kh:28,kr:29,kw:127,kz:54,la:18,lc:20,lk:15,lt:125,lv:120,md:74,me:39,mg:36,mm:10,mo:55,mr:17,mt:196,mu:131,mv:58,mw:17,my:110,mz:27,na:91,ne:19,ng:44,ni:131,np:22,om:107,pa:171,pe:120,ph:163,pk:61,pl:93,py:194,qa:82,ro:141,rs:52,ru:76,sa:74,sg:185,sk:54,sn:26,sv:96,th:66,tj:34,tr:158,tt:138,tw:68,tz:85,ua:37,ug:57,us:100,uz:19,vn:27,xk:13,ye:17,zm:25	iphone-paid=ae:185,cm:130,mm:149,xk:195,ye:176
+1520667102	6004-mac-free=it:112
+1521695710	6023-iphone-free=br:160
+1524153822	6013-iphone-free=bz:182,mm:194	6013-mac-free=al:182,ao:175,fj:17,gh:191,jm:88,kh:141,mt:116,np:172,pk:161,zm:112
+1527119582	6015-iphone-free=ca:45
+1529236446	6027-iphone-free=zm:121
+1529476830	6008-iphone-paid=cd:76
+1530085854	6018-iphone-free=md:163
+1530405086	6016-iphone-free=ag:89,bf:90,bj:42,cd:40,cg:79,ci:87,cm:84,dz:131,ga:43,gm:87,gw:45,ma:132,ml:53,ne:81,sn:103,td:64,tn:64
+1531726814	6007-iphone-free=al:137,bt:181,cd:139,cm:184,ec:131,gw:117,la:194,mg:90,sr:153,tz:114,xk:109
+1532634846	6016-iphone-free=ag:58,al:120,ao:99,ar:63,bb:66,bg:51,bm:84,bo:41,br:111,bs:48,bt:56,bw:43,bz:90,ca:105,cg:183,ci:167,cl:65,cm:140,co:80,cr:65,cz:131,do:119,ec:47,ga:56,gd:63,ge:191,gt:131,gy:23,hn:126,hr:136,hu:120,il:193,it:80,jm:66,ke:170,ky:89,lb:164,lk:159,lt:74,mg:39,mu:75,mw:154,mx:110,mz:52,na:83,nl:193,pa:86,pe:64,pg:180,pl:74,pt:164,ro:123,sb:86,sk:141,sr:194,sv:181,tc:143,tt:35,ua:172,us:90,uy:83,ve:102,za:68,zm:129	iphone-free=gy:119
+1532695774	6020-iphone-free=es:56	6020-mac-free=es:39,lu:196,rs:160
+1532973534	6013-mac-free=co:119,ve:180
+1533035998	6000-iphone-free=kr:148
+1533623774	6000-iphone-free=np:176
+1534656222	6014-iphone-free=mn:134	6014-mac-free=mn:196
+1535156958	6015-mac-free=bs:171
+1535394782	6018-iphone-free=eg:77,gr:75
+1535461342	6014-iphone-paid=il:194,pw:199
+1536303582	6012-iphone-free=ag:144
+1536908766	6012-mac-free=mm:191
+1539643358	6020-iphone-free=ca:118,tw:145
+1540709342	6013-iphone-free=al:164
+1541568222	6005-mac-free=mz:117
+1541571038	6002-mac-free=af:107,ag:169,ao:147,ar:142,at:115,ba:126,bb:175,bf:124,bg:119,bh:149,bj:124,bn:126,bo:128,bt:140,bz:138,cd:116,cg:177,ci:146,cl:106,cm:76,cn:29,cv:111,dz:149,fj:130,fm:187,gd:156,gm:186,gr:61,gt:189,gy:188,hn:182,hr:47,id:124,in:173,iq:142,is:161,ke:198,ky:192,la:161,lb:162,lc:172,lk:53,lt:150,ly:115,md:176,me:111,mg:76,mk:141,ml:150,mm:198,mo:161,mr:148,mt:153,mu:121,mv:91,mw:85,mx:94,mz:76,na:163,ne:103,ni:167,nl:151,om:196,pa:185,pg:59,ph:106,py:152,rs:193,ru:113,rw:168,sb:165,sc:66,se:154,si:194,sk:86,sn:160,sr:94,sv:138,sz:185,td:133,tj:139,tm:88,tn:147,tt:162,tz:149,ug:130,uy:58,xk:169,ye:98,zm:107,zw:150	mac-free=cn:121,hr:161,lk:158
+1542165726	6020-iphone-free=md:110
+1542633182	6023-iphone-free=gd:32
+1542975454	6013-mac-free=tt:169
+1543880158	6002-mac-paid=cy:158,jp:116
+1544491230	6017-iphone-free=af:186,zm:192
+1544598494	6026-iphone-free=ai:193,al:176,ao:155,ba:106,bb:45,bf:145,bh:160,bt:197,bw:160,cd:151,cm:164,dm:77,ga:175,in:145,jo:99,ke:180,kn:103,lb:144,lr:133,ly:89,me:161,mg:189,mk:177,mr:156,mw:128,mz:101,na:163,om:162,pa:166,pg:153,ph:65,pt:165,py:132,rw:184,sa:180,sb:198,sr:164,st:47,sz:167,tt:129,tz:177,ug:143,uy:167,vg:152,xk:79,ye:58,zm:185	6026-mac-free=ly:156
+1545832670	6015-iphone-free=kw:70	6015-mac-free=kw:34
+1546647006	6017-iphone-free=ag:38,ao:160
+1547132638	6005-iphone-free=uy:191	6005-mac-free=mk:117,sk:146
+1548412638	6023-iphone-free=au:103
+1548432862	6023-iphone-free=az:116
+1549852126	6002-iphone-free=fi:178
+1550085598	6000-iphone-paid=bh:97,bs:51,eg:198,hr:118,hu:185,jo:104,kg:39,kh:96,kr:187,lk:108,lu:197,ma:33,tw:131,vn:119,xk:5,zm:20	iphone-paid=xk:158
+1550490334	6027-iphone-free=cd:145	6027-mac-free=ae:53
+1553097438	6024-iphone-free=lu:14	iphone-free=lu:175
+1553741278	6024-iphone-free=my:179,nz:67,sg:122,to:101
+1554042846	6004-mac-free=ru:161
+1558648542	6023-iphone-free=bn:106,kg:116,ru:147
+1559516382	6017-iphone-paid=mv:97
+1559700702	6010-iphone-free=dm:156,lc:7
+1560092382	6002-mac-paid=mo:188
+1562331614	6006-iphone-free=cn:124
+1564426974	6024-iphone-free=tt:161
+1564657118	6017-iphone-free=ae:47,ag:8,ai:99,al:23,am:36,ao:184,ar:49,at:186,au:56,az:100,ba:120,bb:10,be:96,bg:61,bh:19,bo:35,br:107,bs:51,by:25,ca:63,ch:131,cl:41,co:44,cr:44,cy:192,cz:100,de:132,dk:113,dm:115,do:31,dz:44,ec:94,ee:65,eg:44,es:66,fi:152,fm:120,fr:153,ga:93,gb:45,gd:164,ge:29,gr:65,gt:48,gy:43,hn:23,hr:95,hu:112,ie:95,il:47,iq:50,is:71,it:67,jm:163,jo:29,kg:35,kn:138,kw:32,ky:32,kz:24,lb:21,lc:157,lt:72,lv:31,ly:20,ma:62,md:24,mk:71,mn:77,mo:33,mr:41,ms:127,mt:70,mu:89,mw:126,mx:43,mz:135,na:21,ni:15,nl:105,no:109,nz:97,om:25,pa:39,pe:65,pg:84,ph:105,pl:32,pt:38,py:49,qa:53,ro:51,rs:123,ru:15,sa:31,sb:109,sc:21,se:98,si:160,sk:87,sr:66,st:173,sv:29,tc:10,tj:112,tn:45,to:23,tr:191,tt:186,tw:139,ua:28,us:44,uy:31,vc:26,ve:11,vg:130,vu:95,xk:71,ye:38,za:159	iphone-free=tc:176
+1566083806	6006-iphone-paid=kh:31
+1568091870	6016-iphone-free=ae:47
+1568944350	6026-mac-free=tc:29
+1572628190	6004-mac-free=de:163
+1575359710	6015-iphone-free=cm:97
+1578300894	6023-iphone-free=cr:26
+1578841566	6012-mac-paid=cn:177
+1580330718	6016-iphone-free=ar:128,at:27,au:81,be:25,bj:48,bo:108,br:26,ca:51,cd:117,cg:86,ch:25,ci:49,cl:19,cm:122,co:75,cz:92,de:19,do:9,ec:113,ee:38,es:19,fi:109,fr:16,ga:88,gb:130,gr:198,gt:119,hn:42,ie:168,it:21,lt:82,lu:41,mx:26,nl:149,nz:36,pa:19,pe:160,pl:26,pt:68,py:93,sc:149,sn:79,sv:78,ua:30,us:69,uy:13	iphone-free=at:122,be:105,br:125,ch:149,cl:112,de:93,do:33,es:104,fr:75,it:69,mx:110,pa:105,pl:145,uy:49	iphone-grossing=nz:75
+1580562398	6013-iphone-free=no:31	6013-mac-free=no:200
+1581091038	6007-iphone-free=es:81,pt:72
+1581474782	6017-mac-free=sc:36
+1582033374	6023-iphone-free=kh:42
+1582755806	6005-mac-free=in:83
+1583899358	6015-mac-free=ee:188
+1583909598	6000-iphone-paid=lk:106
+1584499678	6017-mac-free=kr:118
+1584823262	6020-iphone-free=eg:26
+1585445598	6018-iphone-free=kw:95
+1586293470	6017-mac-free=fr:200,vc:105
+1587567582	6007-iphone-free=gd:104	6007-mac-free=ee:52
+1590673374	6024-iphone-free=fr:200
+1591409886	6010-iphone-free=gh:80
+1592938462	6002-iphone-free=ky:13,pw:134	iphone-free=ky:112
+1593649374	6004-iphone-free=az:18,me:172,tr:48,uz:160
+1594257374	6013-iphone-free=sk:30	6013-mac-free=sk:123
+1596039134	6015-iphone-free=la:23	6015-mac-free=la:54
+1597068766	6006-iphone-free=tw:144	6006-mac-free=cn:130,hk:115,nz:6,pt:166,tw:118
+1602155998	6006-mac-free=si:126
+1606568414	6013-iphone-free=id:146
+1607119070	6000-iphone-free=vc:192	6000-mac-free=bz:143,ga:135,lc:105,na:58,sc:120,tn:150
+1608212958	6000-iphone-free=ge:103
+1608472542	6003-mac-free=hk:94,kr:199
+1609537502	6017-mac-free=fm:38,lc:152,sz:132
+1609856222	6023-iphone-free=bf:131,bj:158,cg:66,gm:181,lr:15,sl:164,ug:106,zm:188
+1609928670	6024-iphone-free=be:164
+1610218462	6015-mac-free=pg:84
+1610875358	6002-mac-paid=de:164
+1611045854	6017-mac-paid=hk:193
+1611145694	6002-iphone-free=de:52,dk:13	iphone-free=dk:84
+1611156446	6012-iphone-free=to:143
+1611308254	6013-mac-free=az:178,tt:144
+1613683934	6023-iphone-free=cn:123,mo:58,my:128,sg:39
+1614413022	6004-iphone-free=ph:176
+1614658526	6024-iphone-free=es:129
+1615045598	6014-iphone-free=pl:84
+1615283166	6000-iphone-free=jm:98
+1615345118	6012-iphone-paid=ke:119,kg:59,ug:53,uz:67
+1616707550	6009-iphone-free=gt:17	6009-mac-free=gt:17
+1616933854	6005-mac-free=na:122
+1617213662	6002-mac-free=kh:80
+1617484510	6015-iphone-free=sl:58
+1618065630	6009-iphone-free=it:156	6009-mac-free=it:121
+1619077342	6023-iphone-free=cg:162,mg:138
+1621610718	6023-iphone-free=hn:109
+1621987038	6007-mac-free=gt:43
+1622580190	6000-iphone-free=ge:197
+1622610654	6020-iphone-free=pe:162
+1626044382	6003-mac-free=se:182
+1626767582	6002-iphone-free=mv:129	6002-mac-free=bb:182,bg:191,dm:171,gm:184,lr:194,mt:17,pg:200,sz:126,to:164	mac-free=mt:101
+1630226142	6003-mac-free=mv:28,si:107
+1631756254	6014-mac-paid=de:136
+1632740574	6010-iphone-free=bh:144
+1634911966	6011-iphone-paid=jm:175
+1639369182	6015-iphone-free=ca:145
+1641486558	6024-iphone-free=ae:3,af:2,ag:4,ai:1,al:2,am:3,ao:8,ar:1,at:9,au:12,az:3,ba:1,bb:4,be:9,bf:10,bg:9,bh:1,bj:5,bm:17,bn:3,bo:8,br:3,bs:2,bt:15,bw:3,by:72,bz:3,ca:7,cd:10,cg:5,ch:7,ci:13,cl:4,cm:8,co:1,cr:1,cv:3,cy:5,cz:18,de:9,dk:17,dm:1,do:1,dz:1,ec:1,ee:14,eg:1,es:10,fi:19,fj:2,fm:6,fr:9,ga:3,gb:16,gd:10,ge:2,gh:1,gm:4,gr:5,gt:1,gw:3,gy:5,hk:84,hn:1,hr:6,hu:14,id:62,ie:12,il:1,in:47,iq:36,is:5,it:13,jm:3,jo:1,jp:28,ke:13,kg:3,kh:20,kn:3,kr:15,kw:2,ky:22,kz:9,la:16,lb:13,lc:17,lk:1,lr:3,lt:10,lu:7,lv:17,ly:15,ma:1,md:3,me:2,mg:7,mk:2,ml:7,mm:9,mn:2,mo:23,mr:7,ms:9,mt:4,mu:1,mv:1,mw:3,mx:5,my:8,mz:11,na:4,ne:3,ng:1,ni:3,nl:18,no:20,np:6,nr:1,nz:6,om:1,pa:1,pe:1,pg:3,ph:6,pk:1,pl:17,pt:16,pw:3,py:9,qa:2,ro:14,rs:9,rw:6,sa:1,sb:47,sc:3,se:20,sg:1,si:6,sk:13,sl:16,sn:6,sr:4,st:4,sv:1,sz:4,tc:9,td:4,th:3,tj:28,tm:23,tn:3,to:2,tr:73,tt:2,tz:5,ua:7,ug:5,us:6,uy:3,uz:29,vc:12,ve:6,vg:1,vn:42,vu:1,xk:6,ye:2,za:3,zm:1,zw:3	iphone-free=ae:24,af:54,ag:101,ai:23,al:5,am:31,ao:140,ar:10,at:102,au:105,az:24,ba:9,bb:60,be:76,bg:49,bh:14,bj:177,bn:13,bo:166,br:39,bs:37,bw:101,bz:51,ca:84,ch:94,cl:36,co:22,cr:12,cv:56,cy:52,cz:130,de:91,dk:187,dm:15,do:10,dz:26,ec:24,ee:80,eg:7,es:65,fi:184,fj:47,fr:103,gb:124,ge:24,gh:24,gm:111,gr:43,gt:14,gw:125,gy:109,hn:14,hr:48,hu:97,ie:103,il:11,is:58,it:129,jm:47,jo:10,ke:174,kg:26,kn:52,kr:121,kw:22,kz:54,lb:154,lk:6,lt:75,lu:107,lv:89,ly:188,ma:11,md:24,me:9,mg:172,mk:17,mm:163,mn:34,mr:182,mt:42,mu:12,mv:37,mw:74,mx:40,my:80,na:74,ne:75,ng:25,ni:56,nl:166,np:114,nr:23,nz:60,om:17,pa:14,pe:9,pg:72,ph:55,pk:27,pl:90,pt:65,pw:61,py:197,qa:16,ro:70,rs:45,rw:126,sa:6,sc:64,se:180,sg:5,si:63,sk:77,sr:85,st:47,sv:5,sz:97,td:103,th:29,tn:58,to:71,tt:39,ua:28,ug:161,us:64,uy:28,ve:102,vg:14,vu:51,xk:27,ye:23,za:33,zm:1,zw:66
+1641961182	6011-mac-paid=is:66
+1642821342	6027-iphone-free=bf:100,cm:152,gh:146,zw:146
+1643106782	6012-iphone-free=dz:134,ly:70,mr:114,nr:173,ye:6,zw:102
+1643227102	6013-mac-free=pa:21
+1644808414	6004-iphone-paid=cn:26	6004-mac-paid=cn:40
+1659316190	6014-iphone-paid=cn:72	6014-mac-paid=cn:60
+1659844062	6014-mac-paid=it:49,mt:175
+1661159390	6003-iphone-free=sn:51
+1661524446	6009-mac-free=np:141
+1661778398	6004-iphone-free=ma:107	6004-mac-free=ma:59
+1662368734	6018-iphone-free=ee:3,fi:155
+1663407326	6026-mac-free=hn:196,mu:174
+1664352478	6000-iphone-free=az:22	6000-mac-free=az:184
+1664897502	6017-mac-paid=lt:58,ro:135,si:52
+1665539294	6004-iphone-free=kr:123
+1665725406	6015-mac-free=jp:35
+1665819358	6013-mac-free=ru:161,ye:35
+1667160030	6010-iphone-free=ru:147
+1670054878	6003-iphone-free=cm:130	6003-mac-free=mt:155
+1670373086	6002-iphone-free=mu:143,sa:29,ye:73
+1671505630	6014-iphone-paid=cn:63	6014-mac-paid=cn:10
+1671752926	6023-iphone-free=jm:63
+1672181214	6015-mac-free=ba:137
+1672861662	6000-iphone-free=de:194,iq:175,jo:184,kw:142,lb:37,ly:100,to:16
+1673428702	6016-iphone-free=ng:144
+1673803998	6014-iphone-free=zm:111	6014-mac-free=jo:50
+1868130526	6026-iphone-paid=tw:152
+1882715102	6017-iphone-free=ae:171,al:94,am:179,ar:130,at:194,bh:87,bm:27,bt:98,cl:186,co:197,cr:157,cy:91,ec:78,ga:112,gt:149,mk:159,na:31,ni:69,om:124,py:73,to:35,tz:101,ve:102,xk:73,zm:145
+6443582174	6017-iphone-free=py:139
+6443734750	6009-iphone-free=ee:8	6009-mac-free=ee:19,fi:110
+6443921118	6000-iphone-free=eg:47
+6443978974	6027-iphone-free=af:106,cm:164,cn:159,eg:137,ng:178,om:66,tr:160
+6443995614	6012-mac-free=mg:165
+6444007390	6014-mac-paid=ba:48
+6444079326	6013-mac-free=ge:116
+6444287710	6016-mac-free=cv:152
+6444443870	6023-iphone-free=id:60
+6444624862	6017-iphone-free=mr:133	6017-mac-free=mr:70
+6444689630	6002-iphone-free=tw:198
+6444812510	6027-iphone-free=is:79
+6446180574	6002-iphone-paid=zm:77	6002-mac-paid=kg:155
+6446208222	6006-iphone-free=bw:45
+6446208478	6000-iphone-free=jm:117
+6446234334	6020-iphone-free=ye:55
+6446330334	6020-iphone-free=ge:120
+6446394078	6002-iphone-paid=dz:132,me:75,xk:40
+6446409694	6023-iphone-paid=at:191,ch:75
+6446580446	6006-mac-free=mv:67
+6446771678	6006-iphone-free=tz:181
+6446800862	6007-iphone-free=cv:105
+6446878686	6010-iphone-paid=cn:1,hk:114,tw:151	iphone-paid=cn:189
+6447055070	6000-iphone-paid=de:16,hu:3,mt:103	iphone-paid=hu:132
+6447747806	6017-mac-free=bw:166
+6448424670	6024-iphone-free=tm:198
+6448712670	6015-iphone-free=bs:150	6015-mac-free=iq:145,me:117,mt:123,ru:176,si:168,ye:120
+6449020894	6005-iphone-paid=ae:109,at:84,au:170,ca:155,es:123,fr:141,gb:170,in:107,jp:168,mx:106,my:113,om:47,ph:81,se:118,sk:61,tr:98,ua:67,za:113
+6449218782	6010-iphone-free=cy:166,de:200
+6449266654	6011-iphone-free=dk:162,mt:126
+6449294302	6015-iphone-free=ke:113
+6449527006	6002-iphone-free=af:199,ai:178,az:199,bz:102,fj:73,gh:160,gm:92,il:181,iq:79,jo:180,lb:122,ly:144,md:153,mt:99,pk:9,pw:199,sn:171,tj:197,to:139,uz:141,vn:69,ye:30	6002-mac-free=ke:117,kz:181,pe:139	iphone-free=pk:87,ye:188
+6450178270	6000-iphone-free=am:2	iphone-free=am:57
+6450205662	6012-iphone-free=la:52	6012-mac-free=la:45
+6450265822	6009-iphone-free=de:159
+6450621150	6013-mac-free=mw:36
+6450841310	6018-iphone-free=tm:114
+6450900190	6006-mac-free=mm:57
+6451082206	6016-iphone-free=vu:62
+6451154654	6020-iphone-free=pt:142
+6451442142	6016-iphone-free=gw:184
+6452725982	6003-iphone-free=no:83
+6452801246	6003-iphone-free=pl:159
+6453682910	6005-iphone-free=sv:147	6005-mac-free=at:198,ee:124,fi:149,hu:176,ie:173,is:145,mt:156,no:200,sk:138
+6457261534	6002-iphone-paid=ba:144
+6458583774	6013-iphone-free=iq:91,jo:61,ye:82	6013-mac-free=eg:192,iq:30,jo:35,kw:81,om:115,qa:126
+6460855518	6014-iphone-free=fm:172,gw:54
+6460936158	6000-iphone-paid=am:54,rs:40,si:127	6000-mac-paid=sk:118
+6461119454	6012-iphone-free=ye:86
+6464024542	6018-iphone-free=hk:93,mm:131,th:165,tw:78
+6465685726	6002-mac-paid=jp:58	mac-paid=jp:185
+6466693598	6020-iphone-paid=iq:31,pa:172
+6467017950	6003-iphone-free=es:125
+6467408862	6014-mac-paid=ke:173
+6467663582	6001-iphone-free=to:44
+6467719902	6000-iphone-free=ag:90
+6468690398	6014-iphone-free=bm:61,ms:71	6014-mac-free=sa:41
+6468921566	6017-iphone-paid=ch:80
+6468986846	6013-iphone-free=dk:146,za:69
+6469103326	6024-iphone-free=se:94
+6469585886	6013-iphone-free=fm:186,gw:152,to:150	6013-mac-free=sv:152
+6470217950	6000-mac-paid=tj:8	mac-paid=tj:167
+6470307550	6007-iphone-free=nl:54
+6470383838	6017-iphone-free=lu:97,py:118,zw:81
+6470505182	6012-iphone-free=hu:187,is:175,lv:128,pt:172
+6472041694	6014-mac-paid=bh:153,lk:164,md:157,mm:18
+6475139294	6000-iphone-free=vn:103
+6475708894	6020-mac-free=cn:59
+6477335518	6009-mac-free=nl:79
+6477562590	6015-iphone-free=mn:50	6015-mac-free=mn:132
+6477702110	6023-iphone-free=ma:25
+6477841374	6016-iphone-free=cz:22,sk:29	iphone-free=cz:176	iphone-grossing=cz:21,sk:47
+6478125278	6000-iphone-free=cl:192
+6478481118	6007-iphone-free=lr:84
+6478515678	6015-mac-free=bs:124,tt:196
+6478688222	6017-mac-free=pg:200
+6478800094	6012-iphone-paid=ae:179
+6478806238	6012-iphone-paid=do:167	6012-mac-paid=au:180,ca:169,gb:175,nz:106,ph:60,us:140
+6478919646	6007-iphone-free=fj:98
+6479559390	6017-iphone-free=vn:48
+6479697374	6002-iphone-free=mn:111	6002-mac-free=mn:91
+6479835102	6000-mac-free=sr:143
+6480002526	6000-iphone-free=fr:200
+6480127454	6017-iphone-free=ly:39,ye:110
+6480166878	6018-iphone-free=pw:148,sb:133
+6480446430	6007-iphone-free=cn:13,hk:37,mo:25	iphone-free=cn:138
+6495250910	6014-mac-free=ch:197
+6496271582	6002-mac-paid=rs:93
+6497569246	6020-mac-free=in:12
+6499143902	6002-mac-paid=td:17,th:189,us:78	mac-paid=td:43
+6499511774	6027-iphone-free=cn:26,mo:136
+6502063582	6005-iphone-free=py:93,th:27
+6502185694	6016-iphone-free=gm:116,gw:102,mk:156,ml:181,mz:139,sl:147,tc:95,tm:52,tz:130
+6502436062	6015-mac-free=ke:180
+6502924510	6017-iphone-free=jm:182
+6502927070	6016-iphone-free=cn:30
+6503120862	6008-mac-free=ag:139,at:15,au:61,be:52,bg:180,bm:140,br:149,by:50,ch:51,co:96,cz:37,de:22,dk:26,ee:17,es:55,fr:38,gb:179,hk:49,hu:51,ie:52,it:184,jp:43,kn:167,kr:38,lu:152,mk:173,mo:94,my:76,nl:45,ph:111,pl:27,ro:65,rs:23,ru:32,se:33,sg:49,si:145,sk:55,tw:78,us:147,vn:71,xk:142,za:65	mac-free=at:110,ee:179,rs:166
+6503242718	6027-iphone-free=ai:161,at:144,ca:135,ch:194,cz:181,gb:154,ge:168,kz:139,md:188,nl:193,ro:144,si:128,tz:42,us:192,zw:142	6027-mac-free=in:94
+6503262430	6014-iphone-free=ar:172,at:109,az:100,be:156,bo:71,bz:70,ch:171,cl:187,cr:134,de:83,ec:123,ee:123,gd:194,gy:191,hn:110,hu:181,jm:195,ky:189,lu:54,md:92,mx:130,ni:77,nl:128,pa:125,pe:94,pl:115,ro:12,se:184,sv:72,sz:115,tc:188,tm:67,tr:64,tt:81,ve:66
+6503263454	6020-iphone-free=nz:24	6020-mac-free=nz:42
+6504174558	6015-iphone-free=al:41,xk:122	6015-mac-free=al:108
+6504528350	6014-iphone-free=gw:59
+6504602846	6027-iphone-free=cm:61
+6504740318	6027-iphone-free=ae:123,ai:62,ar:200,au:103,az:178,ba:170,be:145,bo:187,bw:18,bz:66,ca:98,co:110,cr:138,cz:103,de:194,dk:114,dz:129,ec:154,eg:144,fr:174,gb:101,ge:111,gh:66,gm:127,gr:142,hu:70,ie:75,in:46,it:134,jm:110,ke:63,kw:80,lc:34,lk:194,lu:75,me:67,mk:29,mn:90,ng:64,nl:163,np:92,nz:119,pk:65,pl:169,pt:89,py:106,ro:142,rs:184,se:127,sk:59,sl:17,sz:43,tn:144,tz:34,ug:61,uz:92,xk:136,za:87,zm:129,zw:160
+6504910302	6003-mac-free=by:117,ge:117,ru:196
+6504959198	6004-iphone-free=am:48,ga:74
+6544785630	6024-iphone-free=th:48
+6572302046	6015-iphone-free=gm:42
+6608971742	6004-iphone-free=cl:163	6004-mac-free=cl:157
+6636545502	6005-mac-paid=ae:41,at:25,au:51,be:56,br:57,ca:68,ch:20,cl:27,cn:45,cz:29,de:27,dk:29,es:51,fi:27,fr:39,gb:44,gr:37,hk:52,id:36,ie:35,il:40,in:38,it:52,lt:22,my:33,nl:42,no:42,pl:36,rs:5,ru:49,se:45,sg:47,th:45,tr:36,tw:33,ua:34,us:70
+6661034718	6003-iphone-paid=co:174
+6663645918	6002-mac-paid=jo:183
+6667112670	6013-iphone-free=lk:93
+6670179294	6023-iphone-free=dz:129,ma:13,mr:22,zm:96
+6670186462	6008-iphone-free=ee:189
+6670204126	6002-iphone-free=dm:41
+6670204894	6012-iphone-free=kz:82
+6670530526	6024-iphone-free=la:29
+6670789598	6014-iphone-free=bn:89,bz:183,id:165,kh:192,kn:151,kr:120,ky:112,la:179,mm:148,mn:137,mo:181,mr:190,ph:195,sc:161,to:69,vn:104
+6698868958	6027-iphone-free=ae:186,ag:6,ai:105,am:52,ar:15,at:14,au:30,az:23,ba:16,be:31,bg:9,bh:74,bj:123,bm:135,bo:19,br:22,bt:146,bw:187,by:32,bz:20,ca:43,cd:124,ch:22,ci:105,cl:11,cn:43,co:16,cr:26,cv:81,cy:16,cz:26,de:23,dk:29,dm:99,do:27,dz:72,ec:16,ee:14,eg:115,es:41,fi:17,fj:67,fm:58,fr:66,ga:123,gb:32,gd:113,ge:29,gh:134,gr:21,gt:17,gw:113,gy:38,hk:93,hn:22,hr:10,hu:20,id:85,ie:35,il:7,iq:39,is:24,it:37,jm:125,jo:70,jp:76,ke:100,kg:28,kh:96,kn:168,kr:74,kw:70,ky:30,kz:24,la:118,lb:71,lc:182,lk:143,lr:165,lt:58,lu:31,lv:7,ly:139,ma:27,md:23,me:41,mk:33,mn:33,mr:137,mt:67,mu:113,mv:88,mw:166,mx:10,my:65,mz:191,ne:49,ng:181,ni:115,nl:23,no:55,np:165,nr:37,nz:40,om:85,pa:19,pe:16,pg:84,ph:82,pk:123,pl:28,pt:25,pw:17,py:37,ro:20,rs:20,ru:30,rw:145,sa:81,sb:58,sc:91,se:37,sg:79,si:15,sk:14,sn:141,sr:48,st:92,sv:20,sz:186,tc:137,td:142,th:32,tj:100,tm:81,tn:92,to:33,tr:14,tt:118,tw:45,tz:101,ua:31,ug:155,us:57,uy:55,uz:38,vc:147,ve:42,vg:5,vn:49,vu:64,xk:80,ye:158,za:58,zw:135	iphone-grossing=td:90
+6698875358	6004-iphone-free=cn:91
+6714472926	6020-mac-free=lb:183
+6736512478	6012-iphone-free=bz:164,mg:67,mm:24,ms:138	6012-mac-free=mm:86
+6736603870	6024-iphone-free=zw:187
+6736767198	6007-iphone-free=xk:74
+6737291742	6024-iphone-free=bn:150,cy:159,dz:81,is:187,ke:75,lk:30,ma:107,mk:137,nr:93,pe:90,pw:55,tt:153
+6737304030	6004-iphone-free=gb:94
+6737482974	6017-iphone-free=np:196
+6737874398	6014-iphone-free=af:101,ai:152,ao:66,ba:170,bf:34,bg:164,bj:31,bn:105,bo:181,bt:36,bw:119,cd:37,cg:48,ci:31,cm:33,co:193,cr:193,do:94,dz:98,ec:169,fj:41,fm:21,ga:27,gh:39,gm:101,gt:88,gy:109,hn:108,id:22,in:117,jp:190,ke:89,kg:77,kh:17,kr:114,la:16,lb:173,lc:185,lk:137,lr:69,ly:115,ma:73,md:124,me:168,mg:53,ml:48,mm:75,mn:126,mr:22,mu:196,mw:105,mx:88,my:102,mz:45,ne:54,ng:17,ni:85,np:49,pa:167,pe:191,pg:9,pk:189,pw:134,py:145,ro:196,rs:138,rw:35,sa:178,sl:48,sn:41,sv:55,sz:160,td:100,th:19,tj:152,tn:54,to:42,tr:149,tz:28,ug:30,uz:151,ve:133,vu:25,xk:178,zm:38,zw:117	iphone-grossing=cg:45,pg:28,ru:99,sb:86
+6738093022	6024-iphone-free=gb:127,ie:72
+6738139102	6003-iphone-free=vn:151
+6738370526	6017-mac-free=cn:169
+6738464990	6004-iphone-free=cz:163,gt:159,hn:153,tw:110
+6738600926	6003-iphone-free=bj:179
+6738740190	6023-iphone-free=pl:140
+6738781406	6013-iphone-free=dk:117
+6738786014	6011-mac-free=tm:158
+6738879966	6012-mac-free=py:185,xk:90
+6738935006	6003-iphone-free=kw:127,om:101
+6739000030	6027-iphone-free=iq:178	6027-mac-free=br:93,fr:155,ge:193,ma:11,mw:191,us:150
+6739311070	6020-iphone-free=sa:180
+6739351774	6000-iphone-free=be:105
+6739422174	6013-iphone-free=fi:65
+6739587550	6013-iphone-free=in:180
+6739642078	6016-iphone-free=co:55,sv:188	6016-mac-free=co:99,ec:178,pa:188,ve:186
+6739699166	6003-iphone-free=at:111	6003-mac-free=at:75
+6739993822	6007-mac-free=do:81
+6740183006	6007-mac-free=no:187
+6740699102	6014-iphone-free=ae:62,ar:103,at:30,au:51,be:23,br:64,bw:200,ca:47,ch:24,cl:29,cz:64,de:22,dk:12,es:30,fi:38,fr:22,gb:26,gr:49,hk:132,hr:96,hu:101,ie:24,il:38,in:177,it:42,jp:54,kr:65,kw:115,kz:99,mx:38,my:182,nl:27,no:13,nz:62,ph:119,pl:33,pt:88,ro:105,ru:72,sa:192,se:19,sg:125,th:151,tr:30,tw:129,ua:40,us:29,vn:177,za:196	6014-mac-free=ar:141,es:47,il:73,sg:162	iphone-grossing=au:99,dk:89,ie:80,no:89,se:97,us:82
+6740914910	6009-iphone-paid=gb:101,in:33,kr:5,tr:52,us:100
+6740993502	6026-mac-paid=ae:183,ar:126,co:144,ie:184,my:149,pe:79,ph:157,ro:186
+6741053150	6005-iphone-free=kr:180	6005-mac-free=kr:163
+6741460190	6013-iphone-free=kr:129
+6741597150	6001-mac-free=gr:198
+6741651166	6015-iphone-free=la:194,th:10	iphone-free=th:93
+6742257118	6015-iphone-free=tz:14	6015-mac-free=tz:45	iphone-free=tz:153
+6742401758	6004-mac-free=hn:96
+6742495454	6004-mac-free=mn:118
+6742533086	6007-iphone-paid=ml:59,ne:23
+6742786270	6001-iphone-free=lt:24	6001-mac-free=lt:73
+6742908894	6002-iphone-free=ba:120,rs:156
+6743154142	6024-iphone-free=ch:111
+6743309790	6001-iphone-free=es:112
+6743431134	6000-mac-free=cz:107
+6743446238	6026-iphone-free=sk:123	6026-mac-free=de:156,es:78,pk:37,ru:92
+6743482846	6004-iphone-free=sa:10	6004-mac-free=sa:8
+6743924702	6012-mac-free=nl:149,no:127,se:56
+6744024030	6015-iphone-free=vn:92
+6744040926	6012-mac-free=tj:158
+6744429534	6018-iphone-free=ag:162,am:116,ba:152,bb:128,be:105,bg:177,bm:115,bs:64,bt:118,bz:30,ca:166,cr:129,de:157,dk:181,ee:73,fi:140,gb:104,gd:156,ge:95,gh:177,gr:47,gy:155,hk:61,hu:143,ie:42,il:77,in:190,is:117,jm:25,kn:130,ky:144,lb:32,lc:152,lv:118,me:121,mk:174,mn:51,mo:109,ms:128,mt:152,mv:98,my:143,nl:180,no:145,np:94,pg:26,pk:138,ro:186,rs:43,sb:148,sc:196,se:85,si:144,sr:153,tc:138,tt:47,tw:38,us:154,vc:115,vg:168,xk:34,za:115,zw:39	iphone-grossing=kn:67
+6744830942	6010-iphone-free=vn:37
+6744871390	6023-iphone-free=eg:180
+6744893918	6010-iphone-free=gb:180
+6745181406	6002-mac-free=kr:194
+6745224670	6002-iphone-free=kz:25
+6745229790	6000-iphone-free=gh:62
+6745754846	6000-iphone-free=mg:83,mv:39
+6745760222	6017-iphone-free=is:6	iphone-free=is:197
+6745916894	6013-iphone-free=af:99,ag:51,bb:52,co:129,cr:61,do:196,ec:34,fj:78,ga:102,gm:107,hn:164,lk:97,lr:53,mu:125,mv:79,mz:131,ng:48,sn:153,th:189,tt:52,vc:21,ve:33
+6746220254	6016-iphone-free=uz:155
+6746387678	6017-iphone-free=me:156
+6746478302	6014-mac-paid=jp:23
+6746725854	6004-iphone-free=rs:80,si:50	6004-mac-free=is:147,us:60
+6747141086	6026-iphone-free=th:191
+6747327710	6004-iphone-free=jp:99
+6747773918	6007-iphone-free=sl:185
+6747808734	6002-iphone-free=bz:122,vu:14	iphone-free=vu:122
+6747975902	6010-iphone-free=by:53
+6747985118	6003-iphone-free=at:143,la:113,si:191,sk:112	6003-mac-free=ar:162,at:187,bb:22,be:158,bw:34,cl:176,cy:77,de:193,dk:124,es:124,fi:118,fr:162,gh:101,gr:99,hu:117,il:57,iq:83,it:150,lt:128,lu:131,lv:182,mt:117,mu:54,no:48,om:146,pe:199,pl:165,pt:170,sg:78,si:98,sk:132,ug:88,uy:134,za:169
+6748038366	6017-iphone-free=lk:23
+6748526302	6020-iphone-free=tr:126
+6748669406	6010-iphone-free=al:177,tz:134
+6748682718	6017-mac-free=il:159
+6748694238	6016-mac-free=af:98,bh:99,eg:46,hk:99,lc:91,mt:3,mw:161,rw:110,sz:58,tt:68,us:174	mac-free=mt:27
+6748822750	6020-iphone-free=tj:190	6020-mac-free=am:149,kg:92
+6748839902	6018-iphone-free=ag:5
+6748861662	6004-mac-free=jo:129,sa:85
+6748929246	6016-mac-paid=at:156
+6749042398	6006-iphone-free=hr:175
+6749408222	6014-iphone-free=cd:178,lr:185,sl:181,ye:178
+6749484510	6000-iphone-free=mu:117,py:68
+6749674718	6002-iphone-free=at:181,be:131,cz:120,fi:196,ie:177,lu:59,nl:170,si:71,sk:139
+6749819102	6000-iphone-free=tr:103
+6749875422	6016-iphone-free=co:165
+6749880286	6015-iphone-free=be:18,lu:168
+6749898462	6010-iphone-free=nl:161
+6751051486	6003-iphone-free=rw:179	6003-mac-free=ke:77
+6751407838	6024-iphone-free=mu:102
+6751428318	6012-iphone-free=af:71,ai:29,ar:4,bo:13,cg:88,cl:33,co:22,cr:28,dm:28,do:30,ec:20,es:45,gt:19,hn:14,mx:31,ni:14,pa:38,pe:21,py:8,sb:144,sr:127,sv:23,to:32,uy:10,ve:17	6012-mac-free=bo:126,co:46,ec:144,ni:138,pe:120,ve:109	iphone-free=ar:104,py:174,uy:138
+6751738846	6003-iphone-free=kh:103
+6751826654	6010-iphone-free=qa:191
+6751838174	6010-iphone-free=ng:77
+6752115934	6027-iphone-paid=cn:118,cz:78,hn:8,pl:94,ru:139,th:115
+6752296670	6004-iphone-free=na:109	6004-mac-free=bw:54,ie:177,my:101,na:28,za:48
+6752300766	6000-iphone-free=ae:199
+6752443870	6002-iphone-paid=de:35,nl:44
+6752514782	6015-iphone-free=la:97
+6752851166	6027-iphone-free=mo:169
+6753151966	6017-iphone-paid=mr:24
+6753281246	6023-iphone-paid=br:127,cz:82,it:182,kz:54,ph:72,sg:160,sv:32
+6753595358	6011-mac-paid=ae:179,be:2,cl:169,fr:11,id:33,in:137,jo:5,kr:160,lk:61,lt:135,mk:22,my:166,ng:64,om:1,pa:47,pe:177,ph:36,pl:125,sa:110,sg:187,si:151,th:45,tr:119,ua:155,uy:101,vn:92	mac-paid=be:12,fr:67,jo:102,om:2
+6753667294	6027-iphone-free=ni:154
+6753818078	6018-iphone-free=uz:54
+6754018526	6004-iphone-free=hr:65,zw:184
+6754086366	6023-iphone-free=cm:8,sn:112
+6754249182	6015-iphone-free=ua:63
+6754331614	6004-iphone-free=bz:195,cl:178,hn:84,mv:70,ni:200,rs:98,uz:197,ve:196,zw:176
+6754395358	6005-mac-free=cz:25
+6754606302	6014-iphone-free=mz:87
+6754816734	6018-iphone-paid=vn:141
+6754965726	6000-iphone-free=zm:184
+6755054558	6017-mac-free=bb:100,be:145,bh:151,bm:113,bn:26,ca:31,gd:95,gy:180,jm:190,ky:43,lr:180,mv:196,tt:3,us:55,xk:82	mac-free=tt:67
+6755182302	6011-mac-free=ch:157,in:75,nz:77
+6755622366	6008-iphone-free=am:143,bm:125,by:55,me:94,ru:28
+6755665118	6026-iphone-paid=au:197,co:50
+6755703262	6015-iphone-free=hk:79,mn:175,mo:29,my:195,sg:70,tw:67
+6755721950	6016-iphone-free=mx:192,tt:100	6016-mac-free=gt:154,pl:161
+6755756254	6010-iphone-free=jp:118
+6755804638	6003-iphone-free=kh:187	6003-mac-free=kh:140
+6756181726	6012-mac-free=ao:162
+6756578526	6024-iphone-free=ar:126
+6756654302	6026-iphone-free=kn:127,vn:103
+6756705246	6002-mac-paid=ge:179
+6756727262	6011-iphone-free=ae:169,az:100,cy:180,dz:58,eg:58,iq:119,jo:135,kh:69,lb:147,ma:25,mg:157,mk:111,ne:113,np:136,qa:115,sn:197,tm:80,tn:69,tr:179,vc:78,zw:138	6011-mac-free=ci:154
+6756815070	6006-iphone-free=hr:58,kn:183,pt:112,si:97,ve:65
+6757243614	6004-iphone-free=al:41,dz:62,ly:159,mr:78,om:126,td:168,ye:104	6004-mac-free=ae:51,az:122,bf:66,bh:121,cd:99,dz:66,eg:41,iq:39,jo:25,kw:31,lb:71,ly:14,ma:85,om:30,qa:64,sa:114,se:174,ye:18
+6757408222	6007-iphone-free=ky:75	6007-mac-free=ae:158,am:83,ar:78,az:102,bg:44,by:97,co:64,cz:56,fr:173,gr:52,hu:88,ie:108,it:137,kr:156,kz:172,no:72,pk:181,pl:41,rw:143,sa:58,sb:193,td:170,tj:11,uy:23,vg:8,xk:172,za:98	mac-free=bg:195,pl:181,tj:52,uy:98,vg:33
+6757433822	6013-mac-free=ye:3
+6757705694	6023-iphone-free=gr:43
+6757802974	6006-iphone-free=zw:28
+6757862366	6014-iphone-paid=cl:57,cr:26
+6757862878	6027-iphone-free=zm:33
+6757947102	6024-iphone-free=dm:186,kn:22,vc:39
+6758029278	6011-mac-free=my:18,tw:28
+6758041566	6024-iphone-free=id:173
+6758160606	6013-iphone-free=bh:57	6013-mac-free=bh:148
+6758286302	6010-iphone-free=qa:160
+6758301662	6015-iphone-free=ve:104
+6758303198	6007-iphone-free=dz:94,il:98,la:126,lb:145,ly:163,mr:200,om:180,sa:155,th:65,tn:114	6007-mac-free=th:119	iphone-grossing=ly:61
+6758521566	6026-iphone-paid=be:113,cz:110,es:142,in:139,kz:70,th:96,tr:178
+6758695902	6012-iphone-free=ye:89
+6758712030	6004-iphone-free=lv:155,si:178	6004-mac-free=ba:47
+6758942430	6024-iphone-free=zw:35
+6758950110	6005-iphone-free=jo:114,si:181,tn:144
+6759006686	6002-iphone-free=by:158,ru:58	6002-mac-free=am:30,kg:146,kz:77,ru:38,tr:135	mac-free=am:69,ru:82
+6759131614	6008-mac-free=jp:181
+6759225822	6020-iphone-paid=py:136
+6759266782	6004-mac-free=gr:144
+6759337182	6013-iphone-free=ai:65,me:170,tm:199
+6759466974	6010-iphone-free=mr:144
+6759469278	6023-iphone-free=mt:75
+6759487198	6015-iphone-free=nl:191
+6759574238	6009-iphone-free=bg:64,gr:4	6009-mac-free=ua:3
+6759591646	6003-iphone-free=ag:4,dm:60	iphone-free=ag:103
+6759702750	6017-iphone-free=uz:182
+6759897822	6027-iphone-free=bj:137,ml:58,uz:184,zm:120	6027-mac-free=il:32,ml:5	mac-free=ml:98
+6759908062	6004-iphone-free=eg:164
+6759934174	6003-iphone-free=ly:142
+6760287198	6006-iphone-free=cn:89,nr:36
+6760490718	6011-iphone-paid=co:18,hu:191,md:160,us:183	6011-mac-paid=lb:89,md:47	iphone-paid=co:115
+6760638430	6017-iphone-free=hk:166
+6760728798	6023-iphone-free=ua:109
+6760936926	6013-iphone-free=cz:173,sk:172
+6760981214	6002-mac-free=cy:95
+6760983774	6026-iphone-paid=cn:167	6026-mac-paid=it:145
+6761168350	6017-iphone-free=lk:189
+6761459934	6017-iphone-free=ae:119,af:182,ag:55,ai:179,al:14,am:21,ao:12,at:37,az:34,ba:32,bb:13,bf:94,bg:16,bh:27,bj:132,bo:30,bs:21,bt:91,bw:9,by:66,ca:52,cd:34,cg:27,ch:22,ci:64,cm:37,co:66,cr:38,cv:14,cy:11,cz:34,de:70,do:21,ec:48,ee:25,eg:29,fi:40,fj:44,fm:5,ga:72,gb:35,gd:17,ge:27,gh:19,gr:10,gt:41,gy:97,hk:36,hn:30,hr:18,hu:22,ie:20,is:40,it:28,jm:5,jo:33,ke:16,kg:90,kn:9,kw:61,ky:58,kz:67,lb:19,lc:16,lk:11,lr:39,lt:16,lu:10,lv:18,ma:127,md:26,me:16,mk:22,ml:20,mn:33,mo:143,mt:8,mu:6,mv:40,mw:75,mz:7,na:1,ng:31,ni:30,nl:15,no:20,om:65,pa:33,pe:81,pg:77,pl:54,pt:14,py:62,qa:38,ro:25,rs:36,ru:181,rw:44,sa:144,sc:25,se:17,si:13,sk:25,sl:23,sn:95,sr:25,sv:47,sz:27,tc:7,td:19,tj:58,tn:130,tt:11,tz:6,ug:9,us:27,uy:23,uz:99,ve:73,vg:44,xk:34,zm:20,zw:3	6017-mac-free=pl:73	iphone-free=fm:198,na:104,tc:121,zw:99	iphone-grossing=cd:85,mw:94
+6761519838	6007-iphone-paid=iq:88
+6761664990	6008-iphone-free=zw:125
+6761799902	6002-iphone-free=ie:92
+6761800158	6026-iphone-free=mm:71
+6761809886	6005-iphone-free=ni:118	6005-mac-free=bj:51,br:31,cd:42,cg:45,ch:160,ci:40,cm:66,cr:197,de:100,gh:133,hn:124,iq:154,is:117,kg:199,kz:188,ml:42,mn:182,mo:134,ne:44,ng:123,om:139,ru:47,tn:84,tr:35,tz:55,ug:132,us:173,uy:130
+6761848030	6017-iphone-free=ua:93
+6761880286	6003-iphone-free=ph:184
+6762023134	6015-iphone-free=cl:11,gt:119,pa:115,pe:120	iphone-free=cl:132
+6762232030	6006-iphone-free=pl:191,rs:46
+6762737374	6027-iphone-free=af:183,sg:24
+6762744030	6014-iphone-free=ph:61
+6763013598	6000-iphone-free=bw:162
+6763953630	6009-iphone-paid=us:4
+6765651934	6013-mac-free=bn:45,hn:130,iq:61,it:61,jm:114
+6766106078	6012-iphone-free=ec:45
+6766441694	6002-iphone-free=tm:175
+6767233246	6027-iphone-free=af:38,iq:113,md:82
+6767725790	6012-iphone-free=kw:132
+6768331998	6020-iphone-free=hu:161
+6768442078	6007-iphone-free=br:15,cv:106,pt:189,ug:25
+6768959454	6008-iphone-free=ag:126,am:195,at:145,au:75,bg:85,bh:165,bm:145,bs:18,bz:184,ca:104,ch:187,cl:161,cy:115,cz:61,de:149,dk:134,ec:200,ee:100,fi:62,gb:85,gm:184,gr:145,gy:61,hr:131,hu:155,ie:29,is:135,it:179,kg:196,kn:9,lb:121,lr:175,lt:53,lu:105,lv:57,md:150,mr:166,mt:163,mu:189,mw:186,na:141,nl:174,no:77,nz:67,pl:76,ro:85,se:109,si:153,sk:87,sl:183,sv:180,tc:136,tt:28,tw:185,us:67,vc:61,zw:180	iphone-free=bs:165,kn:75
+6768990174	6002-iphone-paid=cn:57
+6769085150	6006-iphone-free=ga:81
+6769449438	6001-iphone-paid=ph:131
+6769972958	6012-iphone-free=mw:108
+6770801886	6004-iphone-free=iq:75	6004-mac-free=iq:45
+6771365342	6000-iphone-free=me:104
+6771434206	6013-iphone-free=fi:134
+6772525790	6020-mac-free=bn:24,cn:144,hu:85,mt:64,sk:198
+6772895198	6014-mac-free=uy:19
+6773311198	6007-mac-free=pt:200
+6774050782	6020-mac-free=tr:16
+6774287070	6011-iphone-free=bt:121
+6774593758	6017-iphone-free=ua:21
+6775298270	6026-iphone-free=il:66
+6775563998	6017-mac-free=au:85,pl:82,tj:154
+6775716318	6007-iphone-free=ae:177,al:86,am:87,ba:179,bb:66,ca:138,ch:170,fj:119,gb:160,ge:115,gh:94,gm:88,il:167,in:45,jm:55,ke:100,kh:92,la:129,lk:144,md:187,mk:54,mr:97,ng:84,np:62,om:198,pa:188,ro:171,se:176,sg:111,si:119,sn:170,sv:115,tc:94,tz:142,ug:82,za:163,zw:108
+6775869918	6002-mac-paid=be:10	mac-paid=be:46
+6777439454	6017-iphone-free=td:162
+6777992670	6027-iphone-paid=es:70,sa:120
+6778735326	6011-iphone-free=jp:157
+6779142622	6016-mac-free=lb:129
+6779287518	6017-iphone-free=dz:116,ma:155
+6779562206	6011-mac-free=be:118,ga:168
+6780410334	6023-iphone-free=lb:8
+6780532190	6017-iphone-free=mn:89
+6780647902	6012-iphone-free=tr:167
+6780779230	6023-iphone-free=au:134
+6782102494	6023-iphone-free=ba:146
+6782401246	6006-iphone-free=ae:44,dz:88,eg:29,fr:131,id:44,jo:9,kw:138,ma:10,my:27,om:51,qa:43,sa:95,tn:132,tr:52
+6782403294	6001-iphone-free=cz:114,id:46,mv:199,no:178,om:121,pt:56,sa:156,vn:25
+6784092638	6016-iphone-free=ag:106,al:135,am:179,at:178,au:136,be:186,bf:135,bg:87,bh:79,bo:166,bs:140,bt:164,bw:142,ca:119,cv:107,cz:120,dk:165,dm:112,do:107,ee:113,ga:187,gb:152,ge:142,gh:183,gr:165,gt:197,gy:151,hr:75,hu:150,ie:141,il:50,is:64,ke:22,kh:130,kw:173,kz:115,lb:191,lc:137,lk:134,lt:122,lu:152,ma:127,md:130,me:134,mk:110,mv:71,na:34,ng:31,nl:126,nz:136,pg:171,qa:198,ro:97,rs:55,se:196,si:174,sk:106,to:46,ua:121,vc:71,vg:119,xk:63,za:55,zw:58	6016-mac-free=ph:149
+6784423134	6024-iphone-free=mk:169,xk:87
+6785392094	6000-iphone-free=uz:39
+6785922782	6014-mac-free=br:181,ch:100,cz:153,hu:17,il:94,lv:33,pl:42,se:80,tr:74,tw:31,vn:96
+6786450142	6009-iphone-free=kz:168
+6786467294	6005-mac-free=ug:174
+6786805214	6010-iphone-free=ao:124,ci:100,cz:183,fj:51,ke:89,tm:66,tz:44,vu:144
+6786818782	6015-iphone-free=gt:26
+6787657182	6024-iphone-free=bf:123
+6787791838	6008-iphone-paid=rs:36
+6788484318	6015-iphone-free=az:116
+6788949982	6007-iphone-paid=pl:4	iphone-paid=pl:37
+6789460702	6008-mac-free=pw:52
+6789673438	6017-iphone-free=kg:123
+6789692126	6017-mac-free=xk:110
+6789968094	6026-iphone-free=at:140,be:127,cz:135,eg:200,hu:129,il:112,nl:118
+6790209246	6000-iphone-free=az:126
+6790225118	6024-iphone-free=mz:91
+6790354142	6000-iphone-free=ch:154,de:157
+6790625246	6023-iphone-free=hu:124
+6790636254	6005-iphone-free=kr:188
+6791194334	6002-mac-paid=de:71
+6791361502	6006-mac-free=au:44,cd:198
+6792285150	6016-mac-free=pl:43
+6792468190	6015-mac-free=de:128
+6793110238	6013-iphone-paid=de:37,us:106
+6794677982	6000-iphone-free=sr:44
+6795132126	6013-iphone-paid=fr:26
+6795632606	6020-iphone-free=ar:184
+6799954398	6002-iphone-free=uz:148
+6799988958	6012-iphone-free=am:163,dm:94,nr:143,ru:199,tj:53
+6800157406	6018-iphone-free=lk:185
+6801118430	6013-iphone-free=bo:127
+6802172126	6008-iphone-free=hk:105,mo:191
+6803198942	6003-iphone-free=ug:15	6003-mac-free=ug:78
+6803869918	6012-iphone-free=bn:39,id:151,kh:116,ky:50,la:185,mn:131,mv:150,my:86,ph:44,sg:153,sv:185,vn:149
+6803959262	6020-mac-paid=cn:4	mac-paid=cn:150
+6805760478	6014-iphone-free=ae:120,ph:181,qa:190	6014-mac-free=ph:176	iphone-grossing=id:53,my:55,ph:41,sg:48,th:43
+6805947614	6017-iphone-free=ae:12,bh:8,ca:118,ch:133,dz:48,eg:12,gb:164,gm:136,il:40,iq:86,jo:2,ke:104,kw:12,lb:17,ly:34,ma:63,mr:24,om:5,pw:14,qa:1,rw:62,sa:17,td:68,tn:29,tr:129,ye:6	6017-mac-free=eg:69,om:14,qa:5,tr:82	iphone-free=jo:66,om:132,pw:190,qa:18,ye:115
+6807320286	6020-iphone-free=tj:200
+6807326174	6014-iphone-free=bt:98,by:181,dk:195,ee:134,gd:173,iq:57,is:191,kr:176,ky:163,lt:167,lv:91,mz:171,na:114,no:183,pg:167,pl:198,ru:101,sk:143,sr:120,td:112,tm:199,tz:160
+6807752158	6002-iphone-free=ca:183,gb:154,nl:153
+6807926750	6012-mac-free=nz:42
+6808682206	6016-mac-free=pa:118,tz:8	mac-free=tz:113
+6809466846	6003-mac-free=bt:26,dk:163,gb:150,gh:97,hk:41,is:94,lk:142,lt:192,ma:162,nl:39,pg:16,pk:140
+6809711582	6024-iphone-free=vu:10
+6811083486	6003-mac-free=es:43
+6811122910	6023-iphone-free=bb:34,gb:103,gd:135,jm:107,vc:108
+6811306974	6012-iphone-free=kh:160	6012-mac-free=kh:78
+6811398366	6023-iphone-free=ba:150
+6811717086	6002-mac-free=sl:156
+6812323038	6008-iphone-paid=ph:9	iphone-paid=ph:66
+6812611294	6013-iphone-free=br:155
+6812633054	6010-iphone-free=ae:86
+6812707806	6004-iphone-free=al:176
+6812998110	6020-mac-free=am:23,md:84
+6813028574	6008-mac-free=cr:23
+6813210334	6003-iphone-free=iq:50
+6813791710	6013-iphone-free=ae:124,do:165,ga:110,gh:121,gm:103,iq:89,ke:158,kw:148,lk:148,qa:96
+6814625246	6000-iphone-free=uz:83
+6815193822	6012-iphone-free=ar:99,bs:159,by:132,cl:83,co:134,cr:153,cz:196,do:75,ec:106,es:182,gt:128,hn:47,hu:192,kz:152,mx:56,ni:104,pe:103,pl:100,tc:84,ua:158,uy:57,vc:44,ve:86	6012-mac-free=cl:26,co:38,es:83,in:89,kw:74,kz:51,sg:69
+6815618014	6013-iphone-free=kg:110,tj:107,uz:12	6013-mac-free=uz:182
+6816964574	6003-mac-free=no:114
+6820101342	6027-mac-free=ca:92
+6820222174	6012-mac-free=ch:79
+6820234462	6000-iphone-free=ua:41
+6821963230	6013-mac-free=sk:121
+6822080734	6013-iphone-free=sk:107
+6822618846	6023-iphone-free=kh:10
+6823155678	6012-iphone-paid=kr:123
+6823164126	6018-iphone-free=ua:164
+6823181278	6002-iphone-free=bo:113,br:25,il:122,py:45
+6823919582	6017-mac-free=jp:4	mac-free=jp:119
+6824556766	6017-iphone-free=uy:93
+6825464030	6002-iphone-free=bh:87,bn:26,iq:103,kw:133,om:160,sa:160,th:103
+6826079198	6012-iphone-free=sl:162
+6826298590	6005-iphone-free=ng:69
+6826847454	6006-iphone-free=ae:48,af:199,al:125,at:181,ba:84,be:92,ch:163,de:179,dk:145,dz:117,gb:111,ge:193,gm:49,id:142,in:91,jo:190,ke:81,lb:197,lk:131,lu:148,ma:173,mk:133,mm:140,mu:21,my:180,nl:52,no:107,ph:105,pk:106,qa:143,rw:99,sa:138,se:146,sg:98,tz:137,xk:47,zm:161	6006-mac-free=fr:72,id:24
+6826853342	6007-iphone-free=kr:140
+6826969054	6003-iphone-free=id:139
+6827031774	6003-iphone-free=bs:52
+6827458526	6001-iphone-free=cn:117,ng:74
+6828307166	6008-iphone-free=cn:68
+6829434846	6026-mac-free=ar:6,cl:8
+6829773790	6003-mac-free=dz:106
+6829879262	6014-mac-free=ca:153,hk:172
+6830088670	6001-iphone-free=ru:104
+6830812126	6012-iphone-free=il:18
+6830965726	6010-iphone-free=vn:151
+6831254750	6017-iphone-free=jo:128,om:151
+6831316446	6026-iphone-free=bn:73,id:143,lu:173,my:67,tj:195,vn:182
+6831433438	6016-iphone-free=ar:109,cl:159,cr:160,do:134,ec:111,es:188,gt:79,hn:106,mx:158,ni:117,pa:169,pe:154,sv:71	6016-mac-free=hn:17,iq:14,mx:25,py:45,sv:7,us:183	mac-free=hn:145,sv:47
+6833097950	6009-iphone-free=at:1,be:149,ch:7,de:2,hu:32,it:154,lu:10,lv:39,nl:121,pk:93,si:51,sk:44,tr:159,tz:24,ua:32	6009-mac-free=at:2	iphone-free=at:15,de:84
+6833369310	6020-iphone-free=np:165
+6835003102	6008-iphone-paid=jp:138
+6835176926	6006-iphone-free=uy:194
+6835322846	6011-mac-free=jp:100
+6836613342	6008-iphone-free=ga:200
+6836678878	6011-mac-free=es:28
+6837257950	6017-iphone-free=az:25	6017-mac-free=az:21
+6837280222	6016-iphone-free=pa:192
+6838689502	6014-mac-free=il:79
+6838693086	6015-iphone-free=bj:49
+6838948830	6027-iphone-free=cn:130
+6838955998	6023-iphone-free=ai:5,am:37,ao:75,az:75,bw:56,by:25,ee:128,ge:74,kg:43,ky:177,kz:43,lv:38,md:17,nr:106,pl:163,rs:163,ru:36,tj:120,ua:83,uz:128,vg:156,zm:93	iphone-free=ai:155
+6839475934	6023-iphone-free=lv:187
+6840560862	6008-mac-free=cn:19,hk:71,nz:98,sg:127,tw:127,us:143
+6840796894	6010-iphone-free=sa:193
+6840909278	6012-iphone-paid=ph:49
+6841441246	6020-iphone-free=co:161,np:175
+6841481694	6001-iphone-free=th:175
+6843050206	6014-mac-paid=us:166
+6843085534	6026-iphone-free=cd:166
+6843375070	6000-iphone-free=lr:82,tn:114
+6843435486	6023-iphone-free=ba:35
+6843962078	6018-iphone-free=ee:127
+6844635358	6008-mac-free=ae:124
+6845336542	6023-iphone-free=do:98
+6846503902	6003-iphone-paid=de:48,dk:5,es:141,fr:7,gb:11,nl:6	iphone-paid=dk:119,fr:200,nl:100
+6846601950	6000-iphone-free=eg:86
+6846873822	6023-iphone-free=tn:35
+6846983646	6017-mac-free=my:48
+6847348702	6011-mac-free=gb:42,ru:176,tz:127
+6847477470	6027-mac-free=ru:156
+6847496414	6005-mac-free=in:124
+6849088990	6004-iphone-free=gb:176
+6849146078	6014-iphone-free=az:35
