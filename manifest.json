@@ -1,0 +1,478 @@
+{
+ "version": 1,
+ "updatedAt": "2027-01-02T14:39:53Z",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "fetchedAt": "2026-12-04T22:11:40Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 19,
+    "seconds": 391
+   },
+   "shards": 256
+  },
+  {
+   "date": "2026-12-05",
+   "fetchedAt": "2026-12-05T22:11:32Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 8,
+    "seconds": 384
+   },
+   "shards": 256
+  },
+  {
+   "date": "2026-12-06",
+   "fetchedAt": "2026-12-06T22:11:24Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 6,
+    "seconds": 370
+   },
+   "shards": 256
+  },
+  {
+   "date": "2026-12-07",
+   "fetchedAt": "2026-12-07T22:11:35Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 20,
+    "seconds": 385
+   },
+   "shards": 256
+  },
+  {
+   "date": "2026-12-08",
+   "fetchedAt": "2026-12-08T22:11:30Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 16,
+    "seconds": 383,
+    "kept_from_earlier": 1
+   },
+   "shards": 256
+  },
+  {
+   "date": "2026-12-09",
+   "fetchedAt": "2026-12-09T22:11:20Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 7,
+    "seconds": 372,
+    "kept_from_earlier": 2
+   },
+   "shards": 256
+  },
+  {
+   "date": "2026-12-10",
+   "fetchedAt": "2026-12-10T22:11:12Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 5,
+    "seconds": 363
+   },
+   "shards": 256
+  },
+  {
+   "date": "2026-12-11",
+   "fetchedAt": "2026-12-11T22:11:26Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 12,
+    "seconds": 378
+   },
+   "shards": 256
+  },
+  {
+   "date": "2026-12-12",
+   "fetchedAt": "2026-12-12T22:12:41Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 52,
+    "seconds": 453
+   },
+   "shards": 256
+  },
+  {
+   "date": "2026-12-13",
+   "fetchedAt": "2026-12-13T22:11:19Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 6,
+    "seconds": 370
+   },
+   "shards": 256
+  },
+  {
+   "date": "2026-12-14",
+   "fetchedAt": "2026-12-14T22:11:18Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 8,
+    "seconds": 370
+   },
+   "shards": 256
+  },
+  {
+   "date": "2026-12-15",
+   "fetchedAt": "2026-12-15T22:11:24Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 24,
+    "seconds": 376
+   },
+   "shards": 256
+  },
+  {
+   "date": "2026-12-16",
+   "fetchedAt": "2026-12-16T22:11:32Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 22,
+    "seconds": 384
+   },
+   "shards": 256
+  },
+  {
+   "date": "2026-12-17",
+   "fetchedAt": "2026-12-17T22:55:55Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 17,
+    "seconds": 383
+   },
+   "shards": 256
+  },
+  {
+   "date": "2026-12-18",
+   "fetchedAt": "2026-12-18T22:11:44Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 19,
+    "seconds": 392,
+    "kept_from_earlier": 2
+   },
+   "shards": 256
+  },
+  {
+   "date": "2026-12-19",
+   "fetchedAt": "2026-12-19T22:11:58Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 21,
+    "seconds": 405
+   },
+   "shards": 256
+  },
+  {
+   "date": "2026-12-20",
+   "fetchedAt": "2026-12-20T22:33:19Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 36,
+    "seconds": 415
+   },
+   "shards": 256
+  },
+  {
+   "date": "2026-12-21",
+   "fetchedAt": "2026-12-21T22:13:05Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 73,
+    "seconds": 473,
+    "kept_from_earlier": 1
+   },
+   "shards": 256
+  },
+  {
+   "date": "2026-12-22",
+   "fetchedAt": "2026-12-22T22:14:03Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 0,
+    "seconds": 377,
+    "kept_from_earlier": 3
+   },
+   "shards": 256
+  },
+  {
+   "date": "2026-12-23",
+   "fetchedAt": "2026-12-23T23:05:48Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 7,
+    "seconds": 363
+   },
+   "shards": 256
+  },
+  {
+   "date": "2026-12-24",
+   "fetchedAt": "2026-12-24T23:33:37Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 9,
+    "seconds": 365
+   },
+   "shards": 256,
+   "bestAt": "2026-12-26T00:09:33Z",
+   "best": true
+  },
+  {
+   "date": "2026-12-25",
+   "fetchedAt": "2026-12-25T22:10:39Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 13,
+    "seconds": 387
+   },
+   "shards": 256,
+   "bestAt": "2026-12-27T00:14:25Z",
+   "best": true
+  },
+  {
+   "date": "2026-12-26",
+   "fetchedAt": "2026-12-26T22:17:08Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 29,
+    "seconds": 507
+   },
+   "shards": 256,
+   "bestAt": "2026-12-28T00:14:09Z",
+   "best": true
+  },
+  {
+   "date": "2026-12-27",
+   "fetchedAt": "2026-12-27T22:15:37Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 75,
+    "seconds": 686
+   },
+   "shards": 256,
+   "bestAt": "2026-12-29T00:14:54Z",
+   "best": true
+  },
+  {
+   "date": "2026-12-28",
+   "fetchedAt": "2026-12-28T22:11:13Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 24,
+    "seconds": 401
+   },
+   "shards": 256,
+   "bestAt": "2026-12-30T00:12:54Z",
+   "best": true
+  },
+  {
+   "date": "2026-12-29",
+   "fetchedAt": "2026-12-29T22:14:00Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 85,
+    "seconds": 587
+   },
+   "shards": 256,
+   "bestAt": "2026-12-31T00:13:35Z",
+   "best": true
+  },
+  {
+   "date": "2026-12-30",
+   "fetchedAt": "2026-12-30T22:20:51Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 65,
+    "seconds": 478
+   },
+   "shards": 256,
+   "bestAt": "2027-01-01T00:14:36Z",
+   "best": true
+  },
+  {
+   "date": "2026-12-31",
+   "fetchedAt": "2026-12-31T22:11:53Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 54,
+    "seconds": 465
+   },
+   "shards": 256,
+   "bestAt": "2027-01-02T00:20:11Z",
+   "best": true
+  },
+  {
+   "date": "2027-01-01",
+   "fetchedAt": "2027-01-01T23:49:14Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 22,
+    "seconds": 425,
+    "kept_from_earlier": 6
+   },
+   "shards": 256
+  },
+  {
+   "date": "2027-01-02",
+   "fetchedAt": "2027-01-02T14:39:53Z",
+   "files": [],
+   "stats": {
+    "rss_ok": 175,
+    "rss_fail": 0,
+    "web_ok": 8050,
+    "web_fail": 0,
+    "throttled_rss": 0,
+    "throttled_web": 68,
+    "seconds": 489
+   },
+   "shards": 256
+  }
+ ]
+}
